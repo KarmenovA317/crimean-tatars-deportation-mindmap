@@ -212,7 +212,7 @@ path.kz:not(.way) { fill: #3a3220 !important; stroke: #8f7730; stroke-width: 1.5
 .point.on .stop { fill: var(--text); }
 .point:focus-visible .hit { stroke: var(--blue); stroke-width: 3; }
 .geo:not(.near) .point .place:not(.main) { opacity: 0; transition: opacity .3s; }
-.geo.far .place.main:not(.phone) { opacity: 0; } .geo.far .origin ~ .place { opacity: 1; } .geo.far .land-name { font-size: 20px; } .geo.far .land-name.small { font-size: 15px; }
+.geo.far .place.main:not(.phone) { opacity: 0; } .geo.far .land-name { font-size: 20px; } .geo.far .land-name.small { font-size: 15px; }
 .geo:not(.near) .point:is(:hover, :focus, .on) .place { opacity: 1; }
 .geo:not(.near) .point .stop { scale: .85; }
 .geo.near .place.low { transform: translate(-6px, 18px); }

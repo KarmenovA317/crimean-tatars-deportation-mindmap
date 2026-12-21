@@ -52,7 +52,7 @@ export function createRoute(root, data, shapes, go) {
   S.append(svg('path', { d: shapes.land, class: 'land', 'fill-rule': 'evenodd' }), svg('path', { d: shapes.uzbekistan, class: 'uz' }), svg('path', { d: shapes.kazakhstan, class: 'kz' }), svg('path', { d: shapes.crimea, class: 'crimea' }));
   map.routes.forEach(r => S.append(svg('path', { d: smooth(r.path), class: `way ${r.layer}`, 'data-layer': r.layer, pathLength: 1 }, svg('title', {}, r.label))));
   S.append(pin(67.5, 48.2, svg('text', { class: 'land-name', 'text-anchor': 'middle' }, 'Kazakhstan')), pin(63.2, 41.9, svg('text', { class: 'land-name small', 'text-anchor': 'middle' }, 'Uzbekistan')),
-    pin(map.origin.lon, map.origin.lat, svg('circle', { r: 9, class: 'origin' }), svg('text', { y: 30, 'text-anchor': 'middle', class: 'place main' }, 'Crimea')));
+    pin(map.origin.lon, map.origin.lat, svg('circle', { r: 9, class: 'origin' }), svg('text', { y: 30, 'text-anchor': 'middle', class: 'place main phone' }, 'Crimea')));
 
   const card = el('div', { class: 'card', 'aria-live': 'polite' });
   const points = [...map.points].sort((a, b) => !!a.main - !!b.main).map(p => {
