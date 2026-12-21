@@ -1,0 +1,2845 @@
+{
+  "meta": {
+    "title": "Deportation of the Crimean Tatars to Kazakhstan (1944)",
+    "course": "Soviet Deportation Policy: The fate of peoples deported to Kazakhstan",
+    "description": "An interactive mind map of the 1944 deportation of the Crimean Tatars to Kazakhstan: chronology, causes, local response, living conditions, consequences and source analysis.",
+    "updated": "December 2026",
+    "repo": "https://github.com/KarmenovA317/crimean-tatars-deportation-mindmap"
+  },
+  "center": {
+    "id": "center",
+    "label": "Deportation of the Crimean Tatars to Kazakhstan (1944)",
+    "title": "Deportation of the Crimean Tatars to Kazakhstan (1944)",
+    "lead": "In May 1944 the Soviet state removed the entire Crimean Tatar people from Crimea. About 2 per cent of them were settled in Kazakhstan.",
+    "text": [
+      "The Crimean Tatars are a Turkic, mostly Muslim people who formed in Crimea. The 1939 census counted about 218,000 of them, 19.4 per cent of the peninsula’s population.",
+      "This map has six branches. Open a branch to see its topics, then open a topic to read it with its evidence. Each topic carries a note that says how well its facts are supported.",
+      "Dashed lines connect topics in different branches that explain each other."
+    ],
+    "figures": [
+      {
+        "value": 191044,
+        "label": "people removed from Crimea, according to the NKVD"
+      },
+      {
+        "value": 4286,
+        "label": "counted in Kazakhstan in November 1944"
+      },
+      {
+        "value": 12,
+        "label": "years under the special settler regime"
+      }
+    ],
+    "image": "prewar",
+    "sources": [
+      "razhepaeva",
+      "kurtseitov2024",
+      "pohl"
+    ]
+  },
+  "branches": [
+    {
+      "id": "chronology",
+      "title": "Chronology and geography",
+      "icon": "route",
+      "tint": "#6FA8C7",
+      "side": "left",
+      "figures": [
+        {
+          "value": 191044,
+          "label": "people removed, according to the NKVD"
+        },
+        {
+          "value": 4286,
+          "label": "counted in Kazakhstan, November 1944"
+        }
+      ],
+      "question": "When did it happen, how many people were moved, and where in Kazakhstan did they arrive?",
+      "summary": "In about sixty hours in May 1944 the NKVD emptied Crimea of its Crimean Tatars. Most trains went to Uzbekistan. Kazakhstan received about 2 per cent of the deported, some 4,200 to 4,500 people, plus men sent to forced labour in Guryev.",
+      "evidence": {
+        "level": 3,
+        "label": "Well documented for the USSR, partly for Kazakhstan",
+        "note": "Decrees and NKVD telegrams survive and historians agree on the main dates. The places of settlement inside Kazakhstan rest on a few articles that do not fully agree."
+      },
+      "talking": [
+        "The decree of 11 May 1944 names Uzbekistan as the destination, not Kazakhstan.",
+        "The operation ran from 18 to 20 May. The NKVD reported 191,044 people removed.",
+        "Kazakhstan received about 4,200 to 4,500 settlers, roughly 2 per cent.",
+        "Separately, about 2,000 men were sent to build the Guryev oil refinery."
+      ],
+      "nodes": [
+        {
+          "id": "decrees",
+          "label": "Decrees of April and May 1944",
+          "title": "The decrees behind the deportation",
+          "lead": "The key order is State Defense Committee Decree No. 5859ss of 11 May 1944, signed by Stalin.",
+          "text": [
+            "It ordered all Crimean Tatars to be removed by 1 June and settled permanently in the Uzbek SSR. Families could take up to 500 kg of belongings. The decree planned for 140,000 to 160,000 people and promised building loans of up to 5,000 roubles.",
+            "Kazakhstan is not named as a destination. It appears only in a clause about vehicles for NKVD garrisons in the Uzbek, Kazakh and Kirgiz republics.",
+            "On 21 May a second order sent 10,000 families to forestry work in the Urals and the Volga region. On 2 June, Decree No. 5984ss added 37,000 Bulgarians, Greeks and Armenians, with 7,000 of them assigned to Guryev Region in Kazakhstan."
+          ],
+          "figures": [
+            {
+              "value": 5859,
+              "label": "number of the decree of 11 May 1944",
+              "plain": true
+            },
+            {
+              "value": 7000,
+              "label": "Bulgarians, Greeks and Armenians assigned to Guryev Region"
+            }
+          ],
+          "quote": {
+            "text": "All Tatars are to be banished from the territory of the Crimea",
+            "by": "Decree No. 5859ss, clause 1",
+            "source": "gko5859"
+          },
+          "check": {
+            "status": "unverified",
+            "note": "A decree of 2 April 1944 is often listed as the first step. We found it mentioned only by the historian N. F. Bugai and could not find its text."
+          },
+          "sources": [
+            "gko5859",
+            "gko5984",
+            "pohl",
+            "bugai"
+          ]
+        },
+        {
+          "id": "operation",
+          "label": "Operation of 18–20 May",
+          "title": "Sixty hours in May 1944",
+          "lead": "The round-up began before dawn on 18 May and ended at 16:00 on 20 May.",
+          "text": [
+            "More than 32,000 NKVD troops took part. Families were woken by soldiers, given minutes to pack and driven to railway stations.",
+            "The telegrams to Moscow let us follow the pace: 48,400 people were on trains by the first evening, 136,412 by the second. In the end 180,014 people had been loaded into 67 trains.",
+            "Another 11,000 men had been taken separately for forced labour, which brought the NKVD total to 191,044. The parts add up to 191,014. The small gap is in the original reports."
+          ],
+          "figures": [
+            {
+              "value": 191044,
+              "label": "Crimean Tatars removed, according to the NKVD"
+            },
+            {
+              "value": 67,
+              "label": "trains"
+            }
+          ],
+          "chart": {
+            "type": "bars",
+            "title": "People loaded onto trains, running total",
+            "unit": "people",
+            "data": [
+              {
+                "label": "18 May, 20:00",
+                "value": 48400
+              },
+              {
+                "label": "19 May, 12:00",
+                "value": 119424
+              },
+              {
+                "label": "19 May, 18:00",
+                "value": 136412
+              },
+              {
+                "label": "20 May, 16:00",
+                "value": 180014
+              }
+            ],
+            "source": "pohl"
+          },
+          "image": "uskut",
+          "check": {
+            "status": "disputed",
+            "note": "Totals differ by report: 183,155 (Beria, July 1944), 191,044 (NKVD telegram), 194,111 (Crimean party committee, October 1944)."
+          },
+          "sources": [
+            "pohl",
+            "bugai",
+            "kurtseitov2024"
+          ]
+        },
+        {
+          "id": "arrivals",
+          "label": "Arrivals in Kazakhstan",
+          "title": "How many came to Kazakhstan",
+          "lead": "Four counts give between 4,224 and 4,501 people, about 2 per cent of all deported Crimean Tatars.",
+          "text": [
+            "In November 1944 the NKVD counted 193,865 Crimean Tatars in exile. Of these, 151,136 were in Uzbekistan and 4,286 in Kazakhstan.",
+            "By 1 January 1947 the number in Kazakhstan was almost unchanged: 4,227 people in 1,481 families. The number of families had grown because separated relatives were reunited and households split.",
+            "For scale, Kazakhstan held 815,319 special settlers of all peoples on 1 January 1945. Crimean Tatars were a small minority even among the deported."
+          ],
+          "figures": [
+            {
+              "value": 4286,
+              "label": "Crimean Tatars in Kazakhstan, November 1944"
+            },
+            {
+              "value": 1481,
+              "label": "families, January 1947"
+            }
+          ],
+          "chart": {
+            "type": "bars",
+            "title": "Where deported Crimean Tatars were in November 1944",
+            "unit": "people",
+            "highlight": "Kazakhstan",
+            "data": [
+              {
+                "label": "Uzbekistan",
+                "value": 151136
+              },
+              {
+                "label": "Molotov Region",
+                "value": 10555
+              },
+              {
+                "label": "Mari ASSR",
+                "value": 8597
+              },
+              {
+                "label": "Kemerovo Region",
+                "value": 6743
+              },
+              {
+                "label": "Gorky Region",
+                "value": 5095
+              },
+              {
+                "label": "Kazakhstan",
+                "value": 4286
+              },
+              {
+                "label": "Sverdlovsk Region",
+                "value": 3594
+              },
+              {
+                "label": "Ivanovo Region",
+                "value": 2800
+              },
+              {
+                "label": "Yaroslavl Region",
+                "value": 1059
+              }
+            ],
+            "source": "razhepaeva"
+          },
+          "check": {
+            "status": "disputed",
+            "note": "4,501 (Suleimenova; Kazakhstanskaya Pravda), 4,286 (NKVD, November 1944), 4,224 “Crimeans” (January 1945), 4,227 (January 1947). “Crimeans” in the reports may include people who were not Crimean Tatar."
+          },
+          "sources": [
+            "razhepaeva",
+            "suleimenova",
+            "kalybekova",
+            "kazpravda",
+            "atamura"
+          ]
+        },
+        {
+          "id": "regions",
+          "label": "Where they settled",
+          "title": "Settlement places inside Kazakhstan",
+          "lead": "Published articles point to the east of the country. A later count points to the west and south.",
+          "text": [
+            "Razhepaeva lists Ust-Kamenogorsk, Zyryanovsk (now Altai) and the Ayagoz, Glubokoye, Kurchum, Ulan and Urdzhar districts, plus part of Karaganda Region.",
+            "The count of 1 January 1953 looks different. Guryev Region had 989 Crimean Tatar settlers and Alma-Ata Region 777. The map we used leaves out regions with fewer than 100, and no eastern region appears on it. Karaganda Region already had only 37 people in August 1949.",
+            "Both can be true if families moved or were transferred after 1944, but we found no study that explains the change. Ayagoz and Urdzhar belonged to Semipalatinsk Region in 1944 and are in Abai Region today."
+          ],
+          "figures": [
+            {
+              "value": 989,
+              "label": "Crimean Tatar settlers in Guryev Region, January 1953"
+            },
+            {
+              "value": 37,
+              "label": "in Karaganda Region, August 1949"
+            }
+          ],
+          "chart": {
+            "type": "bars",
+            "title": "Kazakhstan regions with over 100 Crimean Tatar settlers, 1 January 1953",
+            "unit": "people",
+            "data": [
+              {
+                "label": "Guryev",
+                "value": 989
+              },
+              {
+                "label": "Alma-Ata",
+                "value": 777
+              },
+              {
+                "label": "South Kazakhstan",
+                "value": 174
+              },
+              {
+                "label": "Dzhambul",
+                "value": 161
+              }
+            ],
+            "source": "temirgaleev"
+          },
+          "check": {
+            "status": "disputed",
+            "note": "The 1944 list (east) and the 1953 count (west and south) do not match. Treat the exact map of settlement as an open question."
+          },
+          "sources": [
+            "razhepaeva",
+            "temirgaleev"
+          ]
+        },
+        {
+          "id": "labour-army",
+          "label": "Labour army in Guryev",
+          "title": "Men sent to Guryev before the trains left Crimea",
+          "lead": "Eight companies, about 2,000 Crimean Tatar men, reached Guryev three days before the deportation began.",
+          "text": [
+            "They had been called up as if for the army. Instead they were put to work building the Guryev oil refinery. By mid-1944 about 3,000 of its 12,000 builders were Crimean Tatars.",
+            "They lived in unheated adobe dugouts behind barbed wire, with armed guards and penal brigades. Between June and September 1944, 208 men escaped and 92 were caught and prosecuted.",
+            "In April 1945 an official memo blamed “bad” morale on news that the men’s families were starving in Uzbekistan. By November 1945, with the refinery finished, 546 Crimean Tatars remained among 3,476 builders."
+          ],
+          "figures": [
+            {
+              "value": 2000,
+              "label": "men in the first eight companies",
+              "prefix": "≈"
+            },
+            {
+              "value": 208,
+              "label": "escapes, June to September 1944"
+            }
+          ],
+          "quote": {
+            "text": "more like a concentration camp",
+            "by": "Uriye Memetova, on her husband’s account of Guryev",
+            "source": "memetova"
+          },
+          "check": {
+            "status": "partial",
+            "note": "The details come from Kydyralina’s archival article, which we could read only in summary. Two family testimonies (Memetova; The New Times) independently confirm the call-up to Guryev."
+          },
+          "sources": [
+            "kydyralina",
+            "ruwiki",
+            "memetova",
+            "newtimes",
+            "mambetov"
+          ]
+        },
+        {
+          "id": "peoples",
+          "label": "Other peoples deported, 1941–1944",
+          "title": "Deportations to Kazakhstan, 1941–1944",
+          "lead": "The Crimean Tatars were one of many peoples. On 1 January 1945 Kazakhstan held 815,319 special settlers.",
+          "text": [
+            "The first wave, in 1941, was the Soviet Germans, treated as a possible threat once Germany invaded. The later waves followed the return of the Red Army to the North Caucasus and Crimea. Whole peoples were punished for the acts of some.",
+            "The pattern repeated each time: a secret decree, a surprise operation by the NKVD, freight trains, then life under a commandant."
+          ],
+          "table": {
+            "caption": "Main deportations that brought people to Kazakhstan",
+            "head": [
+              "When",
+              "People",
+              "From",
+              "Number"
+            ],
+            "rows": [
+              [
+                "Aug–Dec 1941",
+                "Germans",
+                "Volga region, Crimea and others",
+                "about 420,000 to Kazakhstan"
+              ],
+              [
+                "Nov 1943",
+                "Karachays",
+                "North Caucasus",
+                "45,501 to Kazakhstan"
+              ],
+              [
+                "Dec 1943",
+                "Kalmyks",
+                "Kalmyk ASSR",
+                "mostly to Siberia; 2,541 in Kazakhstan by 1945"
+              ],
+              [
+                "Feb 1944",
+                "Chechens and Ingush",
+                "Checheno-Ingush ASSR",
+                "478,479 removed; 360,405 in Kazakhstan by 1945"
+              ],
+              [
+                "Mar 1944",
+                "Balkars",
+                "Kabardino-Balkaria",
+                "about 37,000 removed, part to Kazakhstan"
+              ],
+              [
+                "May 1944",
+                "Crimean Tatars",
+                "Crimea",
+                "191,044 removed; 4,286 in Kazakhstan"
+              ],
+              [
+                "Jun 1944",
+                "Bulgarians, Greeks, Armenians",
+                "Crimea",
+                "37,000 planned; 7,000 to Guryev Region"
+              ],
+              [
+                "Nov 1944",
+                "Meskhetian Turks and Kurds",
+                "Georgia",
+                "40,000 planned for Kazakhstan"
+              ]
+            ]
+          },
+          "chart": {
+            "type": "bars",
+            "title": "Special settlers in Kazakhstan, 1 January 1945",
+            "unit": "people",
+            "highlight": "Crimeans",
+            "data": [
+              {
+                "label": "Chechens and Ingush",
+                "value": 360405
+              },
+              {
+                "label": "Germans",
+                "value": 243722
+              },
+              {
+                "label": "Former “kulaks”",
+                "value": 135308
+              },
+              {
+                "label": "Karachays",
+                "value": 40767
+              },
+              {
+                "label": "Kabardians and Balkars",
+                "value": 20288
+              },
+              {
+                "label": "Moldova and Baltics",
+                "value": 8064
+              },
+              {
+                "label": "Crimeans",
+                "value": 4224
+              },
+              {
+                "label": "Kalmyks",
+                "value": 2541
+              }
+            ],
+            "source": "kalybekova"
+          },
+          "check": {
+            "status": "confirmed",
+            "note": "The 1945 totals come from an NKVD count published by Kalybekova. Karaganda archives give a wider range, 900,000 to 1,209,000."
+          },
+          "sources": [
+            "kalybekova",
+            "bugai",
+            "atamura",
+            "gko5984"
+          ]
+        },
+        {
+          "id": "route-map",
+          "label": "Map of the routes",
+          "title": "From Crimea to Kazakhstan on the map",
+          "action": "map",
+          "lead": "The map view shows the main destinations and the settlement places in Kazakhstan.",
+          "text": [
+            "Lines are schematic. One survivor remembered that soldiers spoke of the Urals, but at Saratov the train turned south. We found no published timetable for the trains to Kazakhstan.",
+            "Points show places named in the sources. The size of a point does not show the number of people."
+          ],
+          "check": {
+            "status": "partial",
+            "note": "Destinations are documented. The lines between them are our schematic drawing."
+          },
+          "sources": [
+            "razhepaeva",
+            "dzhelilov",
+            "kydyralina",
+            "temirgaleev"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "causes",
+      "title": "Causes and motives",
+      "icon": "scales",
+      "tint": "#C9A227",
+      "side": "left",
+      "figures": [
+        {
+          "value": 20138,
+          "label": "Crimean Tatars in the Red Army, counted by name"
+        },
+        {
+          "value": 479,
+          "label": "deserters of all nationalities in an NKVD certificate"
+        }
+      ],
+      "question": "What did the state accuse the people of, and what did it want to gain?",
+      "summary": "The decree accused the whole people of desertion and collaboration. Some Crimean Tatars did collaborate, but thousands fought in the Red Army and with the partisans. Historians point to border security, plans about Turkey and control of Crimea as the deeper motives.",
+      "evidence": {
+        "level": 3,
+        "label": "Accusations well documented, motives debated",
+        "note": "We have the exact wording of the charges. The leadership never wrote down a full explanation, so motives are reconstructed by historians."
+      },
+      "talking": [
+        "The official reason was treason and collaboration with the German army.",
+        "Collaboration was real but partial. Most collaborators had already left with the Wehrmacht.",
+        "About 20,000 Crimean Tatars served in the Red Army by a cautious count.",
+        "In 1967 the state itself withdrew the charge against the whole people."
+      ],
+      "nodes": [
+        {
+          "id": "charges",
+          "label": "Official accusations",
+          "title": "What the decree claimed",
+          "lead": "Decree No. 5859ss accused the Crimean Tatars of desertion, of serving in German units and of brutality against partisans.",
+          "text": [
+            "Its numbers came from an NKVD memo of 22 April 1944. The memo said that 90,000 people had been called up in Crimea, 20,000 of them Crimean Tatars, and that 20,000 had deserted. That would mean every single one.",
+            "Kurtseitov compared this with the NKVD’s own records: a certificate lists 479 deserters for the whole of Crimea, all nationalities together, over three years.",
+            "The decree punished a nationality, not proven offenders. Children, Communists and serving soldiers’ families were treated in the same way."
+          ],
+          "figures": [
+            {
+              "value": 20000,
+              "label": "deserters claimed in the NKVD memo"
+            },
+            {
+              "value": 479,
+              "label": "deserters of all nationalities in an NKVD certificate"
+            }
+          ],
+          "quote": {
+            "text": "many Crimean Tatars betrayed the Motherland",
+            "by": "Preamble to Decree No. 5859ss",
+            "source": "gko5859"
+          },
+          "check": {
+            "status": "disputed",
+            "note": "The two NKVD figures cannot both be right. The decree used the larger one."
+          },
+          "sources": [
+            "gko5859",
+            "kurtseitov2024",
+            "bugai"
+          ]
+        },
+        {
+          "id": "motives",
+          "label": "Political and strategic motives",
+          "title": "Border security and Turkey",
+          "lead": "Beria wrote to Stalin that Crimean Tatars were undesirable in a border zone. That is a different argument from treason.",
+          "text": [
+            "Many historians connect the deportation with Soviet plans about Turkey and the Black Sea Straits. A Turkic, Muslim people on the coast facing Turkey was seen as a risk.",
+            "The same logic explains why Meskhetian Turks, who had never been under occupation and could not have collaborated, were removed from the Georgian border in November 1944.",
+            "This is an interpretation. No document has been found in which Stalin gives Turkey as the reason."
+          ],
+          "check": {
+            "status": "partial",
+            "note": "Beria’s letter of 10 May 1944 is documented. The link to Turkey is a widely held interpretation by historians."
+          },
+          "sources": [
+            "bugai",
+            "enwiki",
+            "ehistory",
+            "atamura"
+          ]
+        },
+        {
+          "id": "economy",
+          "label": "Labour and resettlement",
+          "title": "Empty houses, needed hands",
+          "lead": "The deportation supplied workers to distant regions and freed land and homes for new settlers.",
+          "text": [
+            "Men were sent to mines, forestry and construction before and after the operation. Uzbek cotton farms, Urals logging camps and the Guryev refinery all received deported labour.",
+            "In July 1944 the State Defense Committee ordered 51,000 people to be moved into Crimea to take over empty collective farms. In 1951 the state was still advertising for settlers.",
+            "Economic gain looks more like a benefit of the deportation than its cause."
+          ],
+          "figures": [
+            {
+              "value": 51000,
+              "label": "new settlers ordered to Crimea in July 1944"
+            }
+          ],
+          "image": "flyer",
+          "check": {
+            "status": "partial",
+            "note": "The resettlement orders are documented. How far economics drove the decision is our reading of the evidence."
+          },
+          "sources": [
+            "bugai",
+            "pohl",
+            "razhepaeva"
+          ]
+        },
+        {
+          "id": "red-army",
+          "label": "Crimean Tatars in the Red Army",
+          "title": "The soldiers the decree left out",
+          "lead": "Estimates of Crimean Tatars in the Red Army range from about 20,000 to 60,000.",
+          "text": [
+            "Kurtseitov’s name-by-name count reaches 20,138. General histories often give about 40,000. The Crimean Tatar national movement claimed 56,000 to 60,000.",
+            "Many of them learned at the front that their families had been deported. After the war 8,995 veterans, including 524 officers, were registered in exile as special settlers.",
+            "About 600 of the 3,783 partisans in Crimea in early 1944 were Crimean Tatars, or 16 per cent."
+          ],
+          "figures": [
+            {
+              "value": 20138,
+              "label": "Red Army soldiers, name-by-name count"
+            },
+            {
+              "value": 8995,
+              "label": "veterans registered in exile"
+            }
+          ],
+          "chart": {
+            "type": "range",
+            "title": "Estimates of Crimean Tatars in the Red Army",
+            "unit": "people",
+            "data": [
+              {
+                "label": "Kurtseitov, by name",
+                "low": 20138,
+                "high": 20138
+              },
+              {
+                "label": "General histories",
+                "low": 40000,
+                "high": 40000
+              },
+              {
+                "label": "National movement",
+                "low": 56000,
+                "high": 60000
+              }
+            ],
+            "source": "kurtseitov2024"
+          },
+          "image": "lyumanov",
+          "check": {
+            "status": "disputed",
+            "note": "The often repeated figure “over 17,000” was not found in any source we could open."
+          },
+          "sources": [
+            "kurtseitov2024",
+            "kurtseitov2016",
+            "krymmyths",
+            "bugai"
+          ]
+        },
+        {
+          "id": "heroes",
+          "label": "Heroes and Amet-Khan Sultan",
+          "title": "A hero of the state that deported his people",
+          "lead": "Fighter pilot Amet-Khan Sultan was made Hero of the Soviet Union twice, in 1943 and in 1945.",
+          "text": [
+            "He was born in Alupka to a Crimean Tatar mother and a Lak father. He shot down 30 aircraft himself and 19 with others.",
+            "In May 1944 he was visiting Alupka and saw the round-up. He went back to the front and won his second gold star a year later. After the war he became a test pilot and died in a test flight in 1971.",
+            "Other Heroes include the bomber pilot Abdraim Reshidov, who flew 222 combat missions, and Uzeir Abduramanov, whom a magazine described in 1944 as an Azerbaijani."
+          ],
+          "figures": [
+            {
+              "value": 30,
+              "label": "personal air victories"
+            },
+            {
+              "value": 2,
+              "label": "gold stars, 1943 and 1945"
+            }
+          ],
+          "image": "amet",
+          "check": {
+            "status": "disputed",
+            "note": "The number of Crimean Tatar Heroes is given as 6, one of them twice (Kurtseitov), plus one award in 1990, or as 8 (Razhepaeva)."
+          },
+          "sources": [
+            "ametkhan",
+            "kurtseitov2016",
+            "razhepaeva"
+          ]
+        },
+        {
+          "id": "collaboration",
+          "label": "Collaboration: what is true",
+          "title": "Collaboration was real, collective guilt was not",
+          "lead": "Some Crimean Tatars served in German-organised units. An honest account has to say so.",
+          "text": [
+            "Reports give 8,684 recruits by January 1942, and historians estimate up to about 20,000 over the whole occupation. Motives ranged from conviction to hunger and the wish to leave prisoner-of-war camps.",
+            "Collaboration existed among every occupied people, Russians and Ukrainians included. Most of those who served the Germans left Crimea with the retreating army, so the trains carried mainly women, children and old people.",
+            "In 1967 the Supreme Soviet admitted that the accusations should not have been made against the whole population."
+          ],
+          "figures": [
+            {
+              "value": 20000,
+              "label": "upper estimate of those who served",
+              "prefix": "up to "
+            }
+          ],
+          "check": {
+            "status": "disputed",
+            "note": "Estimates run from about 8,700 in early 1942 to about 20,000 for the whole war."
+          },
+          "sources": [
+            "razhepaeva",
+            "enwiki",
+            "ukaz493",
+            "hrw"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "response",
+      "title": "Local Kazakh response",
+      "icon": "bread",
+      "tint": "#C98B5E",
+      "side": "left",
+      "figures": [
+        {
+          "value": 1.5,
+          "label": "million deaths in the famine of 1930–1933",
+          "prefix": "≈",
+          "decimals": 1
+        }
+      ],
+      "question": "How did people in Kazakhstan treat those who arrived?",
+      "summary": "Accounts describe food, shelter and practical help, and also insults. The memory of the Kazakh famine of 1930–33 is often given as a reason for sympathy. Direct testimony about Crimean Tatars is thin, so much of the picture comes from other deported groups in the same regions.",
+      "evidence": {
+        "level": 1,
+        "label": "Thinly documented",
+        "note": "Only a handful of testimonies mention Crimean Tatars and Kazakhs together. Many articles state that Kazakhs “shared their last bread” without naming a witness."
+      },
+      "talking": [
+        "Survivors remember Kazakhs bringing food to the trains, sometimes for money.",
+        "Kazakhs had lost about 1.5 million people to famine ten years earlier.",
+        "Not every meeting was kind. Families at the Chilik tobacco farm remember insults.",
+        "This is the least documented branch, and we say so openly."
+      ],
+      "nodes": [
+        {
+          "id": "famine-memory",
+          "label": "Memory of the famine",
+          "title": "A people that had just survived a famine",
+          "lead": "The famine of 1930–1933 killed about 1.5 million people in Kazakhstan, most of them Kazakhs.",
+          "text": [
+            "Estimates run from 1.3 to 2.3 million deaths. Between 38 and 42 per cent of all Kazakhs died, and Kazakhs became a minority in their own republic.",
+            "Ten years later the same villages saw hungry strangers arrive in freight wagons. Kazakh historians often explain the help they received by this shared experience.",
+            "The connection is reasonable, but it is an interpretation. We found no Kazakh witness who says it directly about Crimean Tatars."
+          ],
+          "figures": [
+            {
+              "value": 1.5,
+              "label": "million deaths in the famine, common estimate",
+              "prefix": "≈",
+              "decimals": 1
+            },
+            {
+              "value": 40,
+              "label": "per cent of Kazakhs died",
+              "prefix": "≈"
+            }
+          ],
+          "chart": {
+            "type": "range",
+            "title": "Estimates of deaths in the Kazakh famine",
+            "unit": "million",
+            "decimals": 1,
+            "data": [
+              {
+                "label": "Lowest estimate",
+                "low": 1.3,
+                "high": 1.3
+              },
+              {
+                "label": "Most cited",
+                "low": 1.5,
+                "high": 1.5
+              },
+              {
+                "label": "Highest estimate",
+                "low": 2.3,
+                "high": 2.3
+              }
+            ],
+            "source": "famine"
+          },
+          "check": {
+            "status": "partial",
+            "note": "The death toll is well researched. The link between famine memory and sympathy is an interpretation."
+          },
+          "sources": [
+            "famine",
+            "razhepaeva"
+          ]
+        },
+        {
+          "id": "road-help",
+          "label": "Food at the railway stops",
+          "title": "Flatbread at the railway stops",
+          "lead": "Kemal Dzhelilov, born in 1929, remembered the difference when his train entered Kazakhstan.",
+          "text": [
+            "At earlier stations people had shouted “traitors” at the wagons. In Kazakhstan, he said, Kazakhs came out to the train with flatbread and pies.",
+            "He is careful about it: the food was sold, not given. He explained their behaviour by shared faith.",
+            "This is the clearest first-hand account we found of Kazakhs meeting deported Crimean Tatars. His family travelled on to Uzbekistan."
+          ],
+          "quote": {
+            "text": "as Muslims, they brought us flatbread and pies, though for money",
+            "by": "Kemal Dzhelilov (our translation, shortened)",
+            "source": "dzhelilov"
+          },
+          "check": {
+            "status": "partial",
+            "note": "One first-hand testimony. It describes the journey, not life in Kazakhstan."
+          },
+          "sources": [
+            "dzhelilov"
+          ]
+        },
+        {
+          "id": "neighbours",
+          "label": "Life beside Kazakh neighbours",
+          "title": "Neighbours in East Kazakhstan and Guryev",
+          "lead": "Interviews in East Kazakhstan record concrete acts of help to deported Germans and Chechens in the same districts.",
+          "text": [
+            "A German father returning from the labour army was taken in, fed and driven about 50 km from Zhangiz-Tobe by Kazakh hosts. The Haag family in Zhanaaul was given kumis and curd and learned Kazakh. An orphan named Karl was adopted by a Kazakh family and became Kudaibergen.",
+            "Chechens were helped even though officials had warned local people that they were cannibals.",
+            "A family of Crimean Greeks, deported from Crimea to Guryev in 1944, also remembered that local people helped them settle."
+          ],
+          "check": {
+            "status": "partial",
+            "note": "These examples concern Germans, Chechens and Crimean Greeks. They show the setting, not the Crimean Tatar experience itself."
+          },
+          "sources": [
+            "zhankadamova",
+            "currenttime"
+          ]
+        },
+        {
+          "id": "conflicts",
+          "label": "Tension and insults",
+          "title": "Not only hospitality",
+          "lead": "Families at the Chilik tobacco farm near Alma-Ata remember being insulted by local people for no reason.",
+          "text": [
+            "A descendant interviewed in 2024 said that his parents carried the label of “traitors to the Motherland” and were often insulted “just because”. They needed a permit even to visit the next village.",
+            "Things changed with time. People began to earn, neighbours came to hear the farm’s brass band, and marriages with Kazakhs and Uyghurs became common.",
+            "State propaganda prepared the ground for hostility. In Uzbekistan some arriving trains were met with stones."
+          ],
+          "quote": {
+            "text": "just because, depending on their mood",
+            "by": "Sibir.Realii, 2024, on insults from local people (our translation)",
+            "source": "sibreal"
+          },
+          "check": {
+            "status": "partial",
+            "note": "One family’s memory, recorded in 2024. We found no archival study of such conflicts in Kazakhstan."
+          },
+          "sources": [
+            "sibreal",
+            "enwiki"
+          ]
+        },
+        {
+          "id": "arzy",
+          "label": "A story from literature",
+          "title": "Arzy and the old Kazakh woman",
+          "lead": "A literary account by Grigory Alexandrov tells of a mother whose baby dies on the train.",
+          "text": [
+            "At a halt in the steppe, Arzy hands the child to an old Kazakh woman, who promises to bury it according to Muslim custom.",
+            "Bekirova quotes the scene when she writes about deaths on the journey. It is powerful because many testimonies confirm that the dead were left beside the track.",
+            "It is literature, not a record. We use it to show how the meeting was remembered, not as proof that this event took place."
+          ],
+          "check": {
+            "status": "partial",
+            "note": "Literary source. The practice of leaving the dead at stops is confirmed by testimonies."
+          },
+          "sources": [
+            "bekirova"
+          ]
+        },
+        {
+          "id": "response-limits",
+          "label": "What we cannot claim",
+          "title": "The limits of this branch",
+          "lead": "Textbooks and newspapers say that Kazakhs shared their last bread. Few of them name a witness.",
+          "text": [
+            "General statements appear in Razhepaeva and in Kazakhstanskaya Pravda. They agree with the oral history of other groups, so they are plausible. They do not tell us how often help was given, or where.",
+            "The gap has reasons. Few Crimean Tatars lived in Kazakhstan, large interview projects mostly recorded people who had returned to Crimea, and Soviet people avoided the subject for decades.",
+            "Interviews with families in Atyrau, East Kazakhstan and Almaty regions could still answer the question."
+          ],
+          "check": {
+            "status": "unverified",
+            "note": "We could not verify how common help or conflict was. Any general claim here should be made carefully."
+          },
+          "sources": [
+            "razhepaeva",
+            "kazpravda",
+            "zhankadamova"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "conditions",
+      "title": "Conditions and adaptation",
+      "icon": "barrack",
+      "tint": "#A79B86",
+      "side": "right",
+      "figures": [
+        {
+          "value": 12,
+          "label": "years under the commandant, 1944–1956"
+        },
+        {
+          "value": 1.5,
+          "label": "square metres per person in the worst cases",
+          "decimals": 1
+        }
+      ],
+      "question": "How did deported families live, and how well did they adapt?",
+      "summary": "People arrived after two to three weeks in freight wagons and lived in barracks, dugouts and shared rooms. Until 1956 they could not leave their district without a commandant’s permit. Families did adapt, but mostly through their own work and at the cost of language and schooling.",
+      "evidence": {
+        "level": 2,
+        "label": "Partly documented",
+        "note": "The rules are known from published decrees. Living conditions in Kazakhstan are documented for special settlers in general, rarely for Crimean Tatars alone."
+      },
+      "talking": [
+        "The journey took 15 to 20 days in freight wagons.",
+        "Housing gave each person as little as 1.5 square metres.",
+        "Leaving the district without a permit counted as escape. From 1948 it meant 20 years of hard labour.",
+        "By the 1960s many families had secure work, but school was in Russian only."
+      ],
+      "nodes": [
+        {
+          "id": "journey",
+          "label": "15 to 20 days in freight wagons",
+          "title": "The journey east",
+          "lead": "Families travelled for 15 to 20 days in freight wagons, often in wagons built for cattle.",
+          "text": [
+            "On paper each person had a daily ration of 500 g of bread, with small amounts of meat or fish, cereal and fat, and trains had medical staff. Survivors remember closed doors, thirst, no toilets and food only at some stops.",
+            "Dysentery, typhoid and lice spread. The dead were left at stations or beside the track because families had no time to bury them.",
+            "The NKVD reported 191 deaths on the way. A later calculation gives 7,889."
+          ],
+          "figures": [
+            {
+              "value": 500,
+              "label": "grams of bread a day, on paper"
+            },
+            {
+              "value": 191,
+              "label": "deaths on the way in the NKVD report"
+            }
+          ],
+          "chart": {
+            "type": "bars",
+            "title": "Deaths during the journey: two very different figures",
+            "unit": "people",
+            "data": [
+              {
+                "label": "NKVD report",
+                "value": 191
+              },
+              {
+                "label": "Later calculation",
+                "value": 7889
+              }
+            ],
+            "source": "hrw"
+          },
+          "check": {
+            "status": "disputed",
+            "note": "191 deaths (NKVD) against 7,889 (Tolz; Human Rights Watch, 1991)."
+          },
+          "sources": [
+            "razhepaeva",
+            "hrw",
+            "dzhelilov",
+            "mambetov"
+          ]
+        },
+        {
+          "id": "housing",
+          "label": "Barracks and dugouts",
+          "title": "Housing, hunger and disease",
+          "lead": "New arrivals were placed in shared barracks, dugouts and spare rooms on farms.",
+          "text": [
+            "The norm was 3 square metres per person. Inspections of special settlers in Kazakhstan found 2.2 or even 1.5.",
+            "Typhus broke out in the barracks. Moscow sent soap, petrol and kerosene to every region of Kazakhstan to fight the epidemic, which shows how serious it was.",
+            "Clothing was as scarce as food. In 1946 about 5,000 school-age children of special settlers in South Kazakhstan Region stayed away from school because they had nothing to wear."
+          ],
+          "figures": [
+            {
+              "value": 1.5,
+              "label": "square metres per person in the worst cases",
+              "decimals": 1
+            },
+            {
+              "value": 5000,
+              "label": "children kept from school by lack of clothes, 1946",
+              "prefix": "≈"
+            }
+          ],
+          "chart": {
+            "type": "bars",
+            "title": "Living space per person",
+            "unit": "m²",
+            "decimals": 1,
+            "data": [
+              {
+                "label": "Official norm",
+                "value": 3
+              },
+              {
+                "label": "Found in inspections",
+                "value": 2.2
+              },
+              {
+                "label": "Worst cases",
+                "value": 1.5
+              }
+            ],
+            "source": "razhepaeva"
+          },
+          "image": "elderly",
+          "check": {
+            "status": "partial",
+            "note": "These figures cover all special settlers in Kazakhstan, not only Crimean Tatars."
+          },
+          "sources": [
+            "razhepaeva",
+            "bekirova",
+            "kalybekova"
+          ]
+        },
+        {
+          "id": "regime",
+          "label": "Life under the komendatura",
+          "title": "The special settler regime, 1944–1956",
+          "lead": "Every settler was registered with an NKVD commandant’s office, the komendatura, and had to report regularly.",
+          "text": [
+            "A government resolution of 8 January 1945 set the rules. Settlers could not leave their district without permission. Births, deaths and escapes had to be reported within three days. Breaking the rules meant a fine of up to 100 roubles or up to five days under arrest.",
+            "In November 1948 the exile was declared permanent, and escape became punishable by 20 years of hard labour. In 1954 this was cut to one year.",
+            "Parents and adult children were often settled in different villages and could not meet, even for a funeral."
+          ],
+          "figures": [
+            {
+              "value": 12,
+              "label": "years under the commandant, 1944–1956"
+            },
+            {
+              "value": 20,
+              "label": "years of hard labour for escape, from 1948"
+            }
+          ],
+          "quote": {
+            "text": "enjoy all rights of citizens of the USSR, with the exception of restrictions",
+            "by": "Resolution No. 35 on special settlers, 8 January 1945 (translated by J. O. Pohl)",
+            "source": "pohl"
+          },
+          "image": "deported48",
+          "check": {
+            "status": "confirmed",
+            "note": "The 1945 resolution is published in full. The 1948 decree is cited in several works."
+          },
+          "sources": [
+            "pohl",
+            "razhepaeva",
+            "ruwiki"
+          ]
+        },
+        {
+          "id": "work",
+          "label": "Work on farms, in mines, on sites",
+          "title": "Work",
+          "lead": "Every able-bodied settler had to work. Most Crimean Tatars in Kazakhstan worked on collective and state farms.",
+          "text": [
+            "Some worked in the mines of the Karagandaugol company, others on the Guryev oil refinery. People had no choice of job. Skilled growers of tobacco, grapes and fruit had to start again in a different climate.",
+            "In the Urals and on the Volga most Crimean Tatars were sent to logging and timber rafting, as in the photograph.",
+            "Cotton is often added to the list for Kazakhstan. The sources we read place Crimean Tatars on cotton farms in Uzbekistan, not in Kazakhstan."
+          ],
+          "image": "yazva",
+          "check": {
+            "status": "corrected",
+            "note": "Corrected claim: we found no source for Crimean Tatars on cotton fields in Kazakhstan. The cotton testimonies come from Uzbekistan."
+          },
+          "sources": [
+            "razhepaeva",
+            "kydyralina",
+            "pohl",
+            "dzhelilov"
+          ]
+        },
+        {
+          "id": "schooling",
+          "label": "Schools and trade training",
+          "title": "Schools without the mother tongue",
+          "lead": "Children could go to school, but lessons were in Russian or Kazakh, never in Crimean Tatar.",
+          "text": [
+            "Teenagers were sent to factory training schools, known as FZO, and to trade schools. They could work only inside the settlement area, so higher education was closed to most until 1956.",
+            "After the regime ended, the second generation entered colleges and universities. Education became the main way up for many families.",
+            "The price was the language. School, work and the army all used Russian."
+          ],
+          "check": {
+            "status": "partial",
+            "note": "Described in Razhepaeva for special settlers. We found no school statistics for Crimean Tatars alone."
+          },
+          "sources": [
+            "razhepaeva",
+            "bekirova"
+          ]
+        },
+        {
+          "id": "tobacco",
+          "label": "Tobacco farm at Chilik",
+          "title": "The tobacco farm at Chilik",
+          "lead": "After the war Crimean Tatar tobacco growers helped turn a farm near Alma-Ata into a “millionaire” state farm.",
+          "text": [
+            "From 1946 the farm recruited experienced growers from places of exile in Uzbekistan and the Urals. For once, a skill brought from Crimea was in demand.",
+            "Greeks, Bulgarians, Armenians, Germans, Uyghurs and Kazakhs worked there as well. One descendant remembers a brass band and young people in white shirts dancing.",
+            "Families still meet near the farm each May for the spring festival of Khydyrlez, which has become a day of memory. Gravestones there name the home village in Crimea."
+          ],
+          "figures": [
+            {
+              "value": 777,
+              "label": "Crimean Tatar settlers in Alma-Ata Region, January 1953"
+            }
+          ],
+          "check": {
+            "status": "partial",
+            "note": "Based on press reports and family memories. The 1953 count confirms a community in the region."
+          },
+          "sources": [
+            "sibreal",
+            "tobacco",
+            "temirgaleev"
+          ]
+        },
+        {
+          "id": "effectiveness",
+          "label": "How well adaptation worked",
+          "title": "Did adaptation work?",
+          "lead": "Families survived and many did well at work. As a policy, adaptation failed in its first years and was never fair.",
+          "text": [
+            "The state promised housing, loans and food. Local reports show that much of this came late or not at all. The first two winters were the deadliest.",
+            "What worked came mostly from below: family networks, skills, help from neighbours, mixed marriages and, after 1956, free choice of work.",
+            "If adaptation means having a job and a home, it succeeded by the 1960s. If it means keeping language, culture and the right to go home, it did not."
+          ],
+          "check": {
+            "status": "partial",
+            "note": "This is an assessment based on the evidence in this branch, not a finding from one source."
+          },
+          "sources": [
+            "razhepaeva",
+            "kalybekova",
+            "sibreal"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "consequences",
+      "title": "Losses and consequences",
+      "icon": "candle",
+      "tint": "#B5727A",
+      "side": "right",
+      "figures": [
+        {
+          "value": 26775,
+          "label": "deaths recorded in NKVD files, May 1944 to the end of 1945"
+        },
+        {
+          "value": 13,
+          "label": "years without publications in the language"
+        }
+      ],
+      "question": "What did the deportation do to the people, their language and their homeland?",
+      "summary": "Tens of thousands died in the first years. The autonomous republic was abolished, publishing in Crimean Tatar stopped for thirteen years, and the people were freed in 1956 without the right to go home. Mass return became possible only after 1989.",
+      "evidence": {
+        "level": 2,
+        "label": "Well documented overall, disputed on deaths",
+        "note": "Laws and dates are clear. Death tolls differ greatly between the NKVD, historians and the Crimean Tatar movement. Nobody has published a figure for Kazakhstan alone."
+      },
+      "talking": [
+        "NKVD files record over 26,000 deaths by the end of 1945.",
+        "Estimates of the total loss range from 18 to 46 per cent of the people.",
+        "The often quoted 19.6 per cent covers all peoples deported from Crimea.",
+        "Freedom in 1956 did not include the right to return. That came after 1989."
+      ],
+      "nodes": [
+        {
+          "id": "mortality",
+          "label": "Deaths, 1944–1946",
+          "title": "The deadliest years",
+          "lead": "The NKVD recorded 13,592 deaths from May to December 1944 and another 13,183 in 1945.",
+          "text": [
+            "Hunger, malaria, typhus and dysentery were the main causes. Almost half of the dead in the published breakdown were children under 16.",
+            "The figures do not fit together. Bekirova quotes an NKVD report that gives 16,052 deaths, 10.6 per cent, for Uzbekistan alone in 1944, more than the total above. She gives 13,183 as the 1945 figure for Uzbekistan, not for the whole country.",
+            "We found no figure for Crimean Tatar deaths in Kazakhstan."
+          ],
+          "figures": [
+            {
+              "value": 13592,
+              "label": "recorded deaths, May to December 1944"
+            },
+            {
+              "value": 6096,
+              "label": "children in the published breakdown"
+            }
+          ],
+          "chart": {
+            "type": "bars",
+            "title": "Published breakdown of deaths",
+            "unit": "people",
+            "data": [
+              {
+                "label": "Children",
+                "value": 6096
+              },
+              {
+                "label": "Women",
+                "value": 4525
+              },
+              {
+                "label": "Men",
+                "value": 2562
+              }
+            ],
+            "source": "enwiki",
+            "note": "Wikipedia assigns this breakdown to 1944. Its parts add up to 13,183, exactly the total for 1945, so it probably describes that year."
+          },
+          "image": "funeral",
+          "check": {
+            "status": "disputed",
+            "note": "NKVD totals conflict with each other, and one breakdown is probably misdated. No figure for Kazakhstan was found."
+          },
+          "sources": [
+            "enwiki",
+            "bekirova",
+            "pohl"
+          ]
+        },
+        {
+          "id": "estimates",
+          "label": "Disputed death tolls",
+          "title": "From 18 to 46 per cent",
+          "lead": "Different methods give very different answers to the question of how many people died.",
+          "text": [
+            "The demographer Ediev estimates 34,300 deaths, about 18 per cent. A KGB report gives 22 per cent. One NKVD report gives 27. A survey by the Crimean Tatar movement in the 1960s reached 46.",
+            "The widely used 19.6 per cent comes from a certificate for 1944–45 that counts Crimean Tatars, Bulgarians, Greeks and Armenians together.",
+            "We show the range because choosing one number would hide the disagreement."
+          ],
+          "figures": [
+            {
+              "value": 18,
+              "label": "per cent, lowest estimate"
+            },
+            {
+              "value": 46,
+              "label": "per cent, highest estimate"
+            }
+          ],
+          "chart": {
+            "type": "bars",
+            "title": "Share of the deported who died, by source",
+            "unit": "%",
+            "data": [
+              {
+                "label": "Ediev",
+                "value": 18
+              },
+              {
+                "label": "All Crimean deportees",
+                "value": 19.6
+              },
+              {
+                "label": "KGB",
+                "value": 22
+              },
+              {
+                "label": "NKVD report",
+                "value": 27
+              },
+              {
+                "label": "National movement",
+                "value": 46
+              }
+            ],
+            "decimals": 1,
+            "source": "enwiki"
+          },
+          "check": {
+            "status": "disputed",
+            "note": "The estimates cover different years and groups, so they cannot be averaged."
+          },
+          "sources": [
+            "enwiki",
+            "bugai",
+            "hrw"
+          ]
+        },
+        {
+          "id": "language",
+          "label": "Language and press banned",
+          "title": "A language without books",
+          "lead": "From 1944 to 1957 nothing was published in Crimean Tatar anywhere in the USSR.",
+          "text": [
+            "Schools, newspapers and the theatre closed. The people disappeared from the encyclopedia and could no longer be named in passports. Crimean villages were given Russian names.",
+            "The first newspaper after the ban, Lenin Bayrağı (“Lenin’s Flag”), came out in Tashkent in May 1957. Kazakhstan had no newspaper in the language.",
+            "In the 1999 census only 20 per cent of Crimean Tatars in Kazakhstan said they knew their own language. 97 per cent knew Russian and 63 per cent knew Kazakh."
+          ],
+          "figures": [
+            {
+              "value": 13,
+              "label": "years without publications"
+            },
+            {
+              "value": 20,
+              "label": "per cent knew the language in 1999"
+            }
+          ],
+          "chart": {
+            "type": "bars",
+            "title": "Languages known by Crimean Tatars in Kazakhstan, 1999",
+            "unit": "%",
+            "decimals": 1,
+            "data": [
+              {
+                "label": "Russian",
+                "value": 97.3
+              },
+              {
+                "label": "Kazakh",
+                "value": 62.6
+              },
+              {
+                "label": "Crimean Tatar",
+                "value": 20
+              }
+            ],
+            "source": "razhepaeva"
+          },
+          "image": "alphabet",
+          "check": {
+            "status": "confirmed",
+            "note": "The ban and the 1957 newspaper are widely documented. The language data are from the 1999 census."
+          },
+          "sources": [
+            "razhepaeva",
+            "enwiki",
+            "kurtseitov2024"
+          ]
+        },
+        {
+          "id": "autonomy",
+          "label": "End of the Crimean ASSR",
+          "title": "A republic abolished",
+          "lead": "On 30 June 1945 the Crimean Autonomous Republic became an ordinary region.",
+          "text": [
+            "The autonomy had existed since 1921. A Russian law confirmed its end in June 1946. In February 1954 Crimea was transferred from the Russian to the Ukrainian republic.",
+            "With the republic went the institutions that had supported the language: schools, publishing houses, courses and official use.",
+            "This is why the later movement asked for two things together, the return of people and the return of autonomy."
+          ],
+          "check": {
+            "status": "confirmed",
+            "note": "Dates come from published decrees and agree across sources."
+          },
+          "sources": [
+            "kurtseitov2024",
+            "razhepaeva"
+          ]
+        },
+        {
+          "id": "freed",
+          "label": "Freed in 1956, not returned",
+          "title": "Freedom without a home",
+          "lead": "A decree of 28 April 1956 ended the special settler regime. It did not return property or allow people to live in Crimea.",
+          "text": [
+            "Chechens, Ingush, Karachays, Balkars and Kalmyks got their republics back in 1957. Crimean Tatars, Germans and Meskhetian Turks did not.",
+            "In June 1957 a petition with 6,000 signatures began a long peaceful movement. Decree No. 493 of 5 September 1967 withdrew the mass accusation but claimed that the people had “taken root” where they lived.",
+            "Those who went to Crimea anyway were refused registration and often expelled again."
+          ],
+          "figures": [
+            {
+              "value": 6000,
+              "label": "signatures on the petition of June 1957"
+            }
+          ],
+          "image": "gazette",
+          "check": {
+            "status": "confirmed",
+            "note": "Both decrees are published. The 1967 gazette is shown here."
+          },
+          "sources": [
+            "ukaz493",
+            "hrw",
+            "kurtseitov2024"
+          ]
+        },
+        {
+          "id": "return",
+          "label": "Rehabilitation and return",
+          "title": "The way back, 1987–1991",
+          "lead": "On 14 November 1989 the Supreme Soviet declared the deportations illegal and criminal.",
+          "text": [
+            "Demonstrations in Moscow in July 1987 had forced the subject into the open. A resolution of 28 November 1989 supported the return, and a state programme followed in 1990.",
+            "Kazakhstan passed its own law on victims of mass political repression on 14 April 1993. Ukraine recognised the deportation as genocide on 12 November 2015.",
+            "About half of the Crimean Tatars in Kazakhstan left within four years. Many returned to find their old houses occupied and built new settlements on empty land."
+          ],
+          "image": "sudak",
+          "check": {
+            "status": "partial",
+            "note": "The return programme is dated 15 May 1990 in one article. Human Rights Watch cites Pravda of 17 May 1990. The government resolution is dated 11 July 1990."
+          },
+          "sources": [
+            "kurtseitov2024",
+            "hrw",
+            "razhepaeva"
+          ]
+        },
+        {
+          "id": "community",
+          "label": "Community in Kazakhstan",
+          "title": "Those who stayed",
+          "lead": "The community in Kazakhstan fell from 3,169 people in 1989 to 1,006 ten years later.",
+          "text": [
+            "Most of the decline is return to Crimea. Some of those who stayed had mixed families, homes and graves here.",
+            "A man interviewed in 2024 speaks Crimean Tatar with a Kazakh accent. His wife is Uyghur and his son-in-law is Russian.",
+            "Another interviewee’s father used to look at a family photograph every 18 May and ask which of the people in it were the traitors."
+          ],
+          "figures": [
+            {
+              "value": 3169,
+              "label": "Crimean Tatars in Kazakhstan, 1989"
+            },
+            {
+              "value": 1006,
+              "label": "in 1999"
+            }
+          ],
+          "chart": {
+            "type": "bars",
+            "title": "Crimean Tatars in Kazakhstan, census data",
+            "unit": "people",
+            "data": [
+              {
+                "label": "1970",
+                "value": 2023
+              },
+              {
+                "label": "1989",
+                "value": 3169
+              },
+              {
+                "label": "1999",
+                "value": 1006
+              },
+              {
+                "label": "2009",
+                "value": 1532
+              }
+            ],
+            "source": "ruwiki"
+          },
+          "check": {
+            "status": "confirmed",
+            "note": "Census figures. Some people may have been recorded simply as Tatars."
+          },
+          "sources": [
+            "ruwiki",
+            "razhepaeva",
+            "sibreal"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "source-analysis",
+      "title": "Source analysis",
+      "icon": "archive",
+      "tint": "#8FA98C",
+      "side": "right",
+      "figures": [
+        {
+          "value": 33,
+          "label": "sources listed on this site"
+        },
+        {
+          "value": 8,
+          "label": "claims that could not be confirmed"
+        }
+      ],
+      "question": "What do we know from, how far can we trust it, and what is missing?",
+      "summary": "State documents are precise about orders and numbers but hide failure. Memoirs show what the journey and exile felt like but depend on memory. For Kazakhstan, both kinds are thin. Each strong claim on this site rests on at least one named source.",
+      "evidence": {
+        "level": 2,
+        "label": "Strong on policy, weak on Kazakhstan",
+        "note": "No book is devoted only to Crimean Tatars in Kazakhstan. Two key articles could be read only in summary."
+      },
+      "talking": [
+        "Archive documents show what the state ordered, not always what happened.",
+        "Memoirs show what people lived through, but dates and numbers can slip.",
+        "We trust a claim most when both types of source agree.",
+        "The biggest gap is first-hand testimony from Kazakhstan."
+      ],
+      "nodes": [
+        {
+          "id": "state-documents",
+          "label": "Decrees and NKVD telegrams",
+          "title": "State documents",
+          "lead": "Decrees, telegrams and NKVD certificates are the backbone of the story.",
+          "text": [
+            "Strengths: they were written at the time, carry dates and numbers, and were secret, so they were not made for propaganda.",
+            "Weaknesses: officers reported success to their superiors. 191 deaths on the journey is an example of a figure that few historians accept. Accusations were written to justify a decision that had already been made.",
+            "Pohl notes that the archives are biased but that, on conditions of life, they largely agree with oral history."
+          ],
+          "image": "award",
+          "check": {
+            "status": "confirmed",
+            "note": "Reliability: high for orders, dates and routes. Low for deaths, motives and guilt."
+          },
+          "sources": [
+            "gko5859",
+            "gko5984",
+            "pohl",
+            "bugai"
+          ]
+        },
+        {
+          "id": "memo-1946",
+          "label": "Reports of 1946",
+          "title": "Reports to the Kazakh party leadership",
+          "lead": "In 1946 officials in Kazakhstan reported on the housing, work and health of special settlers.",
+          "text": [
+            "A summer 1946 report by the special settlements department describes children without clothes and lists the needs of settlers. Such reports are valuable because they admit problems.",
+            "A memo of 1 February 1946 to the Central Committee of the Communist Party of Kazakhstan is sometimes quoted with the figure of 3,725 Crimean Tatars. We could not find the document or the number in any source open to us.",
+            "The figure is possible, since counts for 1945 and 1947 are slightly above 4,200, but it stays unconfirmed."
+          ],
+          "check": {
+            "status": "unverified",
+            "note": "Not verified: 3,725 Crimean Tatars in a memo of 1 February 1946."
+          },
+          "sources": [
+            "bekirova",
+            "collection2019",
+            "razhepaeva"
+          ]
+        },
+        {
+          "id": "collections",
+          "label": "Document collections",
+          "title": "Published collections",
+          "lead": "Collections let students check documents without visiting an archive.",
+          "text": [
+            "The most important for Kazakhstan are “Deported Peoples of Kazakhstan: Time and Fate” (Anes, 1998) and the series “From the History of Deportations” by the Presidential Archive, whose third volume covers 1939–1945.",
+            "Editors choose what to print, so a collection also has a point of view. Crimean Tatars take up little space in volumes about Germans, Chechens and Koreans.",
+            "We could see the catalogue records of these books but not their full text. We say so instead of quoting them."
+          ],
+          "check": {
+            "status": "partial",
+            "note": "Reliability: high. Access: limited, because the books are not online in full."
+          },
+          "sources": [
+            "anes",
+            "collection2019",
+            "bekirova"
+          ]
+        },
+        {
+          "id": "memoirs",
+          "label": "Memoirs and oral history",
+          "title": "Memoirs and interviews",
+          "lead": "Testimonies tell us what no report recorded: smells, fear, kindness and shame.",
+          "text": [
+            "The Unutma (“Do not forget”) project collected about 950 testimonies between 2004 and 2011. This site uses Dzhelilov, Memetova and Mambetov, and family stories recorded in Kazakhstan in 2024.",
+            "Most witnesses were children in 1944 and spoke sixty years later. Later reading and family stories can mix with memory. Dates and distances are the weakest part.",
+            "The memoir of Chongar Umerov is named in lists of sources on this topic. We could not find its text, so nothing here depends on it."
+          ],
+          "check": {
+            "status": "unverified",
+            "note": "Not verified: the memoir of Chongar Umerov. The other testimonies are linked below."
+          },
+          "sources": [
+            "dzhelilov",
+            "memetova",
+            "mambetov",
+            "sibreal",
+            "zhankadamova"
+          ]
+        },
+        {
+          "id": "researchers",
+          "label": "Researchers",
+          "title": "Who studies this subject",
+          "lead": "A small group of historians has written about Crimean Tatars in Kazakhstan.",
+          "text": [
+            "Zhanna Kydyralina used archives in western Kazakhstan to describe the Guryev labour army. Fauzia Razhepaeva wrote the fullest recent article on Crimean Tatars in Kazakhstan. Refik Kurtseitov counts soldiers and victims by name.",
+            "N. F. Bugai opened many Moscow documents, but critics say he sometimes repeats the language of the NKVD. J. Otto Pohl works with the same archives and compares them with testimony.",
+            "Several authors write about their own people or region. That gives them access and motivation, and it is one more reason to compare them."
+          ],
+          "check": {
+            "status": "partial",
+            "note": "Kydyralina (2012) and Abdulkhairov (2019) were read only through summaries."
+          },
+          "sources": [
+            "kydyralina",
+            "razhepaeva",
+            "kurtseitov2024",
+            "bugai",
+            "pohl",
+            "abdulkhairov"
+          ]
+        },
+        {
+          "id": "verdict",
+          "label": "How far can we trust the data?",
+          "title": "Our verdict on reliability",
+          "lead": "The outline of events is reliable. Numbers need ranges. The Kazakhstan chapter needs more research.",
+          "text": [
+            "When sources disagreed we compared who counted, when and whom, then showed the range. AI tools helped to search and draft. Figures were then checked against the named sources, and those that failed the check are listed under “What is still missing”."
+          ],
+          "table": {
+            "caption": "How we rate each type of source",
+            "head": [
+              "Source",
+              "Strong on",
+              "Weak on"
+            ],
+            "rows": [
+              [
+                "Decrees and telegrams",
+                "Orders, dates, numbers of trains",
+                "Deaths, motives, guilt"
+              ],
+              [
+                "Local reports, 1945–46",
+                "Housing, food, disease",
+                "Separate data on Crimean Tatars"
+              ],
+              [
+                "Memoirs and interviews",
+                "Daily life, feelings, contact with locals",
+                "Dates, totals"
+              ],
+              [
+                "Academic articles",
+                "Comparison and context",
+                "They often cite each other"
+              ],
+              [
+                "Press and websites",
+                "Family stories, recent events",
+                "Unnamed sources, repeated claims"
+              ],
+              [
+                "Wikipedia",
+                "Finding other sources",
+                "Should not be the final proof"
+              ]
+            ]
+          },
+          "check": {
+            "status": "partial",
+            "note": "This rating is a judgement based on the sources used here, not a measurement."
+          },
+          "sources": [
+            "pohl",
+            "razhepaeva",
+            "bekirova",
+            "enwiki"
+          ]
+        },
+        {
+          "id": "gaps",
+          "label": "What is still missing",
+          "title": "Gaps in the evidence",
+          "lead": "Eight claims could not be confirmed. They are listed here so that nobody repeats them as facts.",
+          "list": [
+            "The text of a State Defense Committee decree of 2 April 1944. Only Bugai mentions it.",
+            "The figure of 3,725 Crimean Tatars in a memo of 1 February 1946.",
+            "The memoir of Chongar Umerov.",
+            "“Over 17,000” Crimean Tatars in the Red Army.",
+            "The exact number of Crimean Tatar Heroes of the Soviet Union, 6 to 8.",
+            "Crimean Tatars working on cotton fields in Kazakhstan.",
+            "The number of Crimean Tatars who died in Kazakhstan.",
+            "Why settlement places in 1944 and 1953 do not match."
+          ],
+          "check": {
+            "status": "unverified",
+            "note": "If you know a document that settles one of these points, please tell us."
+          },
+          "sources": [
+            "bugai",
+            "razhepaeva",
+            "temirgaleev",
+            "kurtseitov2024"
+          ]
+        }
+      ]
+    }
+  ],
+  "links": [
+    {
+      "from": "labour-army",
+      "to": "work",
+      "label": "The men sent to Guryev built its oil refinery."
+    },
+    {
+      "from": "charges",
+      "to": "red-army",
+      "label": "The desertion charge is contradicted by service records."
+    },
+    {
+      "from": "collaboration",
+      "to": "freed",
+      "label": "The mass charge was withdrawn in 1967."
+    },
+    {
+      "from": "peoples",
+      "to": "neighbours",
+      "label": "Other deported peoples lived in the same districts and left more testimony."
+    },
+    {
+      "from": "famine-memory",
+      "to": "housing",
+      "label": "Hosts who had known famine met guests who were starving."
+    },
+    {
+      "from": "conflicts",
+      "to": "tobacco",
+      "label": "Insults and mixed marriages come from the same farm."
+    },
+    {
+      "from": "journey",
+      "to": "mortality",
+      "label": "Weakness and disease on the road led to deaths in the first year."
+    },
+    {
+      "from": "schooling",
+      "to": "language",
+      "label": "Schools without the mother tongue led to loss of the language."
+    },
+    {
+      "from": "regions",
+      "to": "gaps",
+      "label": "Two lists of settlement places do not match."
+    },
+    {
+      "from": "decrees",
+      "to": "state-documents",
+      "label": "The decrees are our main archival source."
+    },
+    {
+      "from": "economy",
+      "to": "return",
+      "label": "New settlers in Crimea made the return harder."
+    },
+    {
+      "from": "response-limits",
+      "to": "memoirs",
+      "label": "The branch is thin because testimony is thin."
+    }
+  ],
+  "timeline": {
+    "intro": "From the German invasion to the return programme. Entries marked in gold concern Kazakhstan directly.",
+    "events": [
+      {
+        "date": "22 June 1941",
+        "year": 1941,
+        "title": "Germany invades the USSR",
+        "text": "Crimean Tatars are called up with everyone else. By the end of the year most of Crimea is occupied.",
+        "node": "red-army",
+        "sources": [
+          "kurtseitov2024"
+        ]
+      },
+      {
+        "date": "August 1941",
+        "year": 1941,
+        "title": "Germans of Crimea and the Volga deported",
+        "text": "More than 60,000 Crimean Germans are removed first. By December about 420,000 Germans have been moved to Kazakhstan.",
+        "node": "peoples",
+        "kz": true,
+        "sources": [
+          "kalybekova",
+          "bugai"
+        ]
+      },
+      {
+        "date": "November 1943",
+        "year": 1943,
+        "title": "Karachays deported",
+        "text": "45,501 people are sent to Kazakhstan.",
+        "node": "peoples",
+        "kz": true,
+        "sources": [
+          "bugai"
+        ]
+      },
+      {
+        "date": "December 1943",
+        "year": 1943,
+        "title": "Kalmyks deported",
+        "text": "The Kalmyk republic is abolished. Most Kalmyks are sent to Siberia.",
+        "node": "peoples",
+        "sources": [
+          "bugai"
+        ]
+      },
+      {
+        "date": "February 1944",
+        "year": 1944,
+        "title": "Chechens and Ingush deported",
+        "text": "478,479 people are removed. Most of them are sent to Kazakhstan.",
+        "node": "peoples",
+        "kz": true,
+        "sources": [
+          "bugai",
+          "kalybekova"
+        ]
+      },
+      {
+        "date": "March 1944",
+        "year": 1944,
+        "title": "Balkars deported",
+        "text": "About 37,000 people are sent to Kazakhstan and Kyrgyzstan.",
+        "node": "peoples",
+        "kz": true,
+        "sources": [
+          "bugai"
+        ]
+      },
+      {
+        "date": "22 April 1944",
+        "year": 1944,
+        "title": "NKVD memo accuses the Crimean Tatars",
+        "text": "It claims 20,000 deserters, the same number as all Crimean Tatars called up.",
+        "node": "charges",
+        "sources": [
+          "kurtseitov2024"
+        ]
+      },
+      {
+        "date": "11 May 1944",
+        "year": 1944,
+        "title": "Decree No. 5859ss",
+        "text": "Stalin signs the order to remove all Crimean Tatars to Uzbekistan by 1 June.",
+        "node": "decrees",
+        "key": true,
+        "sources": [
+          "gko5859"
+        ]
+      },
+      {
+        "date": "Mid-May 1944",
+        "year": 1944,
+        "title": "Labour army reaches Guryev",
+        "text": "Eight companies of Crimean Tatar men arrive three days before the deportation.",
+        "node": "labour-army",
+        "kz": true,
+        "sources": [
+          "kydyralina",
+          "ruwiki"
+        ]
+      },
+      {
+        "date": "18–20 May 1944",
+        "year": 1944,
+        "title": "The deportation of the Crimean Tatars",
+        "text": "In about sixty hours 180,014 people are loaded into 67 trains. With the men taken separately the total is 191,044.",
+        "node": "operation",
+        "key": true,
+        "sources": [
+          "pohl"
+        ]
+      },
+      {
+        "date": "2 June 1944",
+        "year": 1944,
+        "title": "Decree No. 5984ss",
+        "text": "Bulgarians, Greeks and Armenians of Crimea are to be deported. 7,000 people are assigned to Guryev Region.",
+        "node": "decrees",
+        "kz": true,
+        "sources": [
+          "gko5984"
+        ]
+      },
+      {
+        "date": "June to September 1944",
+        "year": 1944,
+        "title": "Escapes from Guryev",
+        "text": "208 men leave the refinery site. 92 are caught and prosecuted.",
+        "node": "labour-army",
+        "kz": true,
+        "sources": [
+          "kydyralina",
+          "ruwiki"
+        ]
+      },
+      {
+        "date": "November 1944",
+        "year": 1944,
+        "title": "4,286 Crimean Tatars counted in Kazakhstan",
+        "text": "The NKVD registers 193,865 in all places of exile. In the same month Meskhetian Turks are deported from Georgia.",
+        "node": "arrivals",
+        "kz": true,
+        "key": true,
+        "sources": [
+          "razhepaeva",
+          "atamura"
+        ]
+      },
+      {
+        "date": "8 January 1945",
+        "year": 1945,
+        "title": "Rules for special settlers",
+        "text": "Leaving the district without a permit becomes escape.",
+        "node": "regime",
+        "sources": [
+          "pohl"
+        ]
+      },
+      {
+        "date": "30 June 1945",
+        "year": 1945,
+        "title": "Crimean ASSR abolished",
+        "text": "The autonomous republic becomes an ordinary region of Russia.",
+        "node": "autonomy",
+        "sources": [
+          "kurtseitov2024"
+        ]
+      },
+      {
+        "date": "1946",
+        "year": 1946,
+        "title": "Tobacco growers recruited to Chilik",
+        "text": "Families move from Uzbekistan and the Urals to a farm near Alma-Ata.",
+        "node": "tobacco",
+        "kz": true,
+        "sources": [
+          "sibreal",
+          "tobacco"
+        ]
+      },
+      {
+        "date": "1 January 1947",
+        "year": 1947,
+        "title": "4,227 people in 1,481 families",
+        "text": "The count for Kazakhstan has hardly changed since 1944.",
+        "node": "arrivals",
+        "kz": true,
+        "sources": [
+          "razhepaeva"
+        ]
+      },
+      {
+        "date": "26 November 1948",
+        "year": 1948,
+        "title": "Exile declared permanent",
+        "text": "Escape is now punished with 20 years of hard labour.",
+        "node": "regime",
+        "sources": [
+          "ruwiki"
+        ]
+      },
+      {
+        "date": "5 March 1953",
+        "year": 1953,
+        "title": "Death of Stalin",
+        "text": "Two months earlier 989 Crimean Tatar settlers were counted in Guryev Region and 777 in Alma-Ata Region.",
+        "node": "regions",
+        "kz": true,
+        "sources": [
+          "temirgaleev"
+        ]
+      },
+      {
+        "date": "19 February 1954",
+        "year": 1954,
+        "title": "Crimea transferred to Ukraine",
+        "text": "The region passes from the Russian to the Ukrainian Soviet republic.",
+        "node": "autonomy",
+        "sources": [
+          "kurtseitov2024"
+        ]
+      },
+      {
+        "date": "28 April 1956",
+        "year": 1956,
+        "title": "Special settler regime ends",
+        "text": "People are free to move, but not to return to Crimea or claim property.",
+        "node": "freed",
+        "key": true,
+        "sources": [
+          "kurtseitov2024",
+          "razhepaeva"
+        ]
+      },
+      {
+        "date": "May 1957",
+        "year": 1957,
+        "title": "First newspaper after the ban",
+        "text": "Lenin Bayrağı begins to appear in Tashkent. A petition with 6,000 signatures follows in June.",
+        "node": "language",
+        "sources": [
+          "enwiki",
+          "razhepaeva"
+        ]
+      },
+      {
+        "date": "5 September 1967",
+        "year": 1967,
+        "title": "Decree No. 493",
+        "text": "The mass accusation is withdrawn. The decree says the people have “taken root” elsewhere.",
+        "node": "freed",
+        "sources": [
+          "ukaz493"
+        ]
+      },
+      {
+        "date": "July 1987",
+        "year": 1987,
+        "title": "Demonstrations in Moscow",
+        "text": "Crimean Tatars protest near Red Square and demand the right to return.",
+        "node": "return",
+        "sources": [
+          "hrw"
+        ]
+      },
+      {
+        "date": "14 November 1989",
+        "year": 1989,
+        "title": "Deportations declared criminal",
+        "text": "The Supreme Soviet recognises the deportations as illegal. 3,169 Crimean Tatars live in Kazakhstan in this year.",
+        "node": "return",
+        "kz": true,
+        "key": true,
+        "sources": [
+          "kurtseitov2024",
+          "ruwiki"
+        ]
+      },
+      {
+        "date": "May to July 1990",
+        "year": 1990,
+        "title": "State programme for return",
+        "text": "A government resolution of 11 July 1990 sets out the first steps. Families in Kazakhstan begin to leave for Crimea.",
+        "node": "return",
+        "kz": true,
+        "key": true,
+        "sources": [
+          "hrw",
+          "razhepaeva"
+        ]
+      }
+    ]
+  },
+  "map": {
+    "note": "Coastlines and the outline of Kazakhstan are modern and simplified. Lines are schematic: the exact routes of the trains to Kazakhstan are not recorded in the sources used here.",
+    "origin": {
+      "name": "Crimea",
+      "lat": 45.2,
+      "lon": 34.4
+    },
+    "layers": [
+      {
+        "id": "kz",
+        "label": "Settlement in Kazakhstan",
+        "colour": "gold"
+      },
+      {
+        "id": "labour",
+        "label": "Labour army",
+        "colour": "rose"
+      },
+      {
+        "id": "other",
+        "label": "Other destinations",
+        "colour": "blue"
+      }
+    ],
+    "views": [
+      {
+        "id": "all",
+        "label": "Whole route",
+        "box": [
+          30,
+          37,
+          91,
+          62
+        ]
+      },
+      {
+        "id": "east",
+        "label": "East Kazakhstan",
+        "box": [
+          76,
+          44.8,
+          88,
+          52.2
+        ]
+      },
+      {
+        "id": "guryev",
+        "label": "Guryev",
+        "box": [
+          30,
+          41.5,
+          57,
+          54.5
+        ]
+      },
+      {
+        "id": "south",
+        "label": "Alma-Ata and the south",
+        "box": [
+          62,
+          38.2,
+          82.5,
+          46.8
+        ]
+      }
+    ],
+    "routes": [
+      {
+        "layer": "other",
+        "path": [
+          [
+            34.4,
+            45.2
+          ],
+          [
+            36.2,
+            48.5
+          ],
+          [
+            46,
+            51.5
+          ],
+          [
+            55.1,
+            51.8
+          ],
+          [
+            61.7,
+            46.8
+          ],
+          [
+            65.5,
+            44.8
+          ],
+          [
+            69.25,
+            41.3
+          ]
+        ],
+        "label": "To Uzbekistan"
+      },
+      {
+        "layer": "other",
+        "path": [
+          [
+            34.4,
+            45.2
+          ],
+          [
+            37.6,
+            50.5
+          ],
+          [
+            45,
+            53.2
+          ],
+          [
+            49.5,
+            56.2
+          ],
+          [
+            56.25,
+            58
+          ]
+        ],
+        "label": "To the Urals and the Volga"
+      },
+      {
+        "layer": "kz",
+        "path": [
+          [
+            46,
+            51.5
+          ],
+          [
+            50.15,
+            53.2
+          ],
+          [
+            61.4,
+            55.1
+          ],
+          [
+            73.4,
+            55
+          ],
+          [
+            80.2,
+            53
+          ],
+          [
+            80.3,
+            50.4
+          ],
+          [
+            82.6,
+            49.95
+          ]
+        ],
+        "label": "To East Kazakhstan"
+      },
+      {
+        "layer": "kz",
+        "path": [
+          [
+            69.2,
+            54.8
+          ],
+          [
+            71.4,
+            51.2
+          ],
+          [
+            73.1,
+            49.8
+          ]
+        ],
+        "label": "To Karaganda"
+      },
+      {
+        "layer": "labour",
+        "path": [
+          [
+            36.2,
+            48.5
+          ],
+          [
+            46,
+            51.5
+          ],
+          [
+            49,
+            50.2
+          ],
+          [
+            51.9,
+            47.1
+          ]
+        ],
+        "label": "To Guryev"
+      }
+    ],
+    "points": [
+      {
+        "name": "Tashkent",
+        "phone": true,
+        "lat": 41.3,
+        "lon": 69.25,
+        "layer": "other",
+        "main": true,
+        "text": "Uzbekistan received 151,136 of the deported, by far the largest group.",
+        "node": "arrivals"
+      },
+      {
+        "name": "Samarkand",
+        "labelSide": "left",
+        "lat": 39.65,
+        "lon": 66.97,
+        "layer": "other",
+        "text": "Samarkand Region had 31,604 Crimean Tatar settlers in June 1944.",
+        "node": "arrivals"
+      },
+      {
+        "name": "Molotov (Perm)",
+        "lat": 58,
+        "lon": 56.25,
+        "layer": "other",
+        "main": true,
+        "text": "Molotov Region received 10,555 people, mostly for forestry.",
+        "node": "work"
+      },
+      {
+        "name": "Yoshkar-Ola",
+        "lat": 56.63,
+        "lon": 47.9,
+        "layer": "other",
+        "text": "The Mari republic received 8,597 people.",
+        "node": "arrivals"
+      },
+      {
+        "name": "Kemerovo",
+        "lat": 55.35,
+        "lon": 86.09,
+        "layer": "other",
+        "text": "Kemerovo Region received 6,743 people.",
+        "node": "arrivals"
+      },
+      {
+        "name": "Gorky",
+        "labelSide": "left",
+        "lat": 56.3,
+        "lon": 44,
+        "layer": "other",
+        "text": "Gorky Region received 5,095 people.",
+        "node": "arrivals"
+      },
+      {
+        "name": "Guryev (Atyrau)",
+        "labelSide": "left",
+        "lat": 47.1,
+        "lon": 51.9,
+        "layer": "labour",
+        "main": true,
+        "text": "About 2,000 men were sent here before the deportation to build the oil refinery. 989 settlers were counted in the region in 1953.",
+        "node": "labour-army"
+      },
+      {
+        "name": "Kuibyshev (Samara)",
+        "lat": 53.2,
+        "lon": 50.15,
+        "layer": "labour",
+        "text": "Some of the men called up in spring 1944 were sent to work here.",
+        "node": "labour-army"
+      },
+      {
+        "name": "Rybinsk",
+        "labelSide": "left",
+        "lat": 58.05,
+        "lon": 38.85,
+        "layer": "labour",
+        "text": "One of the three cities that received 6,000 conscripted men.",
+        "node": "labour-army"
+      },
+      {
+        "name": "Tula",
+        "labelSide": "left",
+        "lat": 54.2,
+        "lon": 37.6,
+        "layer": "labour",
+        "text": "5,000 men were sent to the coal mines of the Moscow and Tula regions.",
+        "node": "labour-army"
+      },
+      {
+        "name": "Ust-Kamenogorsk",
+        "labelNear": "below",
+        "lat": 49.95,
+        "lon": 82.6,
+        "layer": "kz",
+        "main": true,
+        "text": "Named by Razhepaeva as a main place of settlement in 1944.",
+        "node": "regions"
+      },
+      {
+        "name": "Zyryanovsk (Altai)",
+        "lat": 49.73,
+        "lon": 84.27,
+        "layer": "kz",
+        "text": "A mining town. Renamed Altai in 2019.",
+        "node": "regions"
+      },
+      {
+        "name": "Glubokoye",
+        "labelSide": "left",
+        "lat": 50.14,
+        "lon": 82.31,
+        "layer": "kz",
+        "text": "District on the Irtysh, north-west of Ust-Kamenogorsk.",
+        "node": "regions"
+      },
+      {
+        "name": "Ulan district",
+        "labelSide": "left",
+        "lat": 49.45,
+        "lon": 82.3,
+        "layer": "kz",
+        "approx": true,
+        "text": "Farming district south of Ust-Kamenogorsk. The point is approximate.",
+        "node": "regions"
+      },
+      {
+        "name": "Kurchum",
+        "lat": 48.57,
+        "lon": 83.66,
+        "layer": "kz",
+        "text": "District on the right bank of the Irtysh.",
+        "node": "regions"
+      },
+      {
+        "name": "Ayagoz",
+        "labelSide": "left",
+        "lat": 47.97,
+        "lon": 80.43,
+        "layer": "kz",
+        "text": "Railway town. Part of Semipalatinsk Region in 1944, of Abai Region today.",
+        "node": "regions"
+      },
+      {
+        "name": "Urdzhar",
+        "lat": 47.09,
+        "lon": 81.63,
+        "layer": "kz",
+        "text": "District near the Chinese border. In Abai Region today.",
+        "node": "regions"
+      },
+      {
+        "name": "Karaganda",
+        "lat": 49.8,
+        "lon": 73.1,
+        "layer": "kz",
+        "main": true,
+        "text": "Some settlers worked in the Karaganda mines. Only 37 people were left on the register in August 1949.",
+        "node": "regions"
+      },
+      {
+        "name": "Chilik",
+        "lat": 43.6,
+        "lon": 78.25,
+        "layer": "kz",
+        "main": true,
+        "text": "Tobacco growers moved here after 1946. Alma-Ata Region had 777 settlers in 1953.",
+        "node": "tobacco"
+      }
+    ]
+  },
+  "images": {
+    "prewar": {
+      "file": "prewar.webp",
+      "alt": "Studio portrait of three young Crimean Tatar men in sheepskin hats, 1920",
+      "caption": "Crimean Tatar men in a studio portrait, 1920. From the collection of the Crimean Ethnographic Museum.",
+      "author": "Unknown",
+      "date": "1920",
+      "licence": "Public domain",
+      "src": "https://commons.wikimedia.org/wiki/File:Crimean_Tatars,_1920.jpg",
+      "w": 492,
+      "h": 768,
+      "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+    },
+    "uskut": {
+      "file": "uskut.webp",
+      "alt": "Hillside village of flat-roofed stone houses, with no people visible",
+      "caption": "The mountain village of Uskut in 1945, a year after its Crimean Tatar residents were removed.",
+      "author": "Unknown",
+      "date": "1945",
+      "licence": "Public domain",
+      "src": "https://commons.wikimedia.org/wiki/File:Uskut.jpg",
+      "w": 747,
+      "h": 498,
+      "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+    },
+    "funeral": {
+      "file": "funeral.webp",
+      "alt": "Five people in winter coats standing by a fresh grave in the snow",
+      "caption": "A Crimean Tatar funeral in Krasnovishersk, Molotov Region (Urals), 1944. No free photograph from Kazakhstan was found.",
+      "author": "Unknown",
+      "date": "1944",
+      "licence": "CC BY-SA 4.0",
+      "src": "https://commons.wikimedia.org/wiki/File:The_Funeral.jpg",
+      "w": 640,
+      "h": 419,
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "yazva": {
+      "file": "yazva.webp",
+      "alt": "A group of workers standing on timber-rafting platforms on a river",
+      "caption": "Exiled Crimean Tatars at timber rafting on the Yazva river, Urals, 1948.",
+      "author": "Unknown",
+      "date": "1948",
+      "licence": "CC BY-SA 4.0",
+      "src": "https://commons.wikimedia.org/wiki/File:Exiled_Crimean_Tatars_near_the_river_of_Yazva.jpg",
+      "w": 640,
+      "h": 467,
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "deported48": {
+      "file": "deported48.webp",
+      "alt": "A group in heavy padded winter clothing standing beside a truck in snow",
+      "caption": "Former residents of the Crimean villages of Otuzy and Shelen in exile near Krasnovishersk, Urals, 1948.",
+      "author": "Unknown",
+      "date": "1948",
+      "licence": "CC BY-SA 4.0",
+      "src": "https://commons.wikimedia.org/wiki/File:Deported_from_Crimea.jpg",
+      "w": 640,
+      "h": 389,
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "elderly": {
+      "file": "elderly.webp",
+      "alt": "An elderly woman in a headscarf and patterned skirt in front of wooden barracks",
+      "caption": "Ismi, a mother of nine, in front of wooden housing in Krasnovishersk, Urals, 1946.",
+      "author": "Unknown",
+      "date": "1946",
+      "licence": "CC BY-SA 4.0",
+      "src": "https://commons.wikimedia.org/wiki/File:Crimean_Tatars_elderly_in_exile.jpg",
+      "w": 559,
+      "h": 800,
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "amet": {
+      "file": "amet.webp",
+      "alt": "Smiling fighter pilot in a leather helmet standing by his aircraft",
+      "caption": "Amet-Khan Sultan beside his Yak-7 fighter, 1942.",
+      "author": "Unknown",
+      "date": "1942",
+      "licence": "Public domain",
+      "src": "https://commons.wikimedia.org/wiki/File:Amet-khan_Sultan_with_Yak-7.jpg",
+      "w": 500,
+      "h": 304,
+      "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+    },
+    "award": {
+      "file": "award.webp",
+      "alt": "Typed Soviet military award form with a round stamp",
+      "caption": "An archival record at work: the 1945 award list that put Amet-Khan Sultan forward for his second gold star.",
+      "author": "Soviet military archive document",
+      "date": "1945",
+      "licence": "CC0",
+      "src": "https://commons.wikimedia.org/wiki/File:Award_list_Amet-khan_Sultan.jpg",
+      "w": 880,
+      "h": 1158,
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    "lyumanov": {
+      "file": "lyumanov.webp",
+      "alt": "Typed award form with a handwritten note replacing the proposed honour",
+      "caption": "Nomination of battalion commander Emir Lyumanov for Hero of the Soviet Union. The form names him as a Crimean Tatar. He received the Order of Lenin instead.",
+      "author": "Unknown",
+      "date": "1941",
+      "licence": "Public domain",
+      "src": "https://commons.wikimedia.org/wiki/File:Emir_Lyumanov_nomination_for_the_title_Hero_of_the_Soviet_Union.jpg",
+      "w": 880,
+      "h": 1248,
+      "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+    },
+    "alphabet": {
+      "file": "alphabet.webp",
+      "alt": "Printed table matching Latin and Cyrillic letters",
+      "caption": "The 1938 table that moved written Crimean Tatar from Latin to Cyrillic letters. Six years later publishing stopped altogether.",
+      "author": "Unknown",
+      "date": "1938",
+      "licence": "Public domain",
+      "src": "https://commons.wikimedia.org/wiki/File:Crimean_Tatar_alphabet_Janalif-Cyrillic.png",
+      "w": 453,
+      "h": 626,
+      "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+    },
+    "flyer": {
+      "file": "flyer.webp",
+      "alt": "Printed Soviet flyer in a decorative frame",
+      "caption": "A 1951 flyer inviting collective farmers from other regions to move to “rich and fertile” Crimea.",
+      "author": "Resettlement Department",
+      "date": "1951",
+      "licence": "Public domain",
+      "src": "https://commons.wikimedia.org/wiki/File:Agitation_flyer_crimea_russians_resettlement.jpg",
+      "w": 500,
+      "h": 725,
+      "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+    },
+    "gazette": {
+      "file": "gazette.webp",
+      "alt": "Two printed pages of an official Soviet gazette",
+      "caption": "The Supreme Soviet gazette of 1967 with Decree No. 493. It cleared the people of the mass charge but did not let them go home.",
+      "author": "Supreme Soviet of the USSR",
+      "date": "1967",
+      "licence": "Public domain",
+      "src": "https://commons.wikimedia.org/wiki/File:%D0%A3%D0%BA%D0%B0%D0%B7_493_-_%D0%92%D0%B5%D0%B4%D0%BE%D0%BC%D0%BE%D1%81%D1%82%D0%B8_%D0%92%D0%B5%D1%80%D1%85%D0%BE%D0%B2%D0%BD%D0%BE%D0%B3%D0%BE_%D0%A1%D0%BE%D0%B2%D0%B5%D1%82%D0%B0_%D0%A1%D0%BE%D1%8E%D0%B7%D0%B0_%D0%A1%D0%BE%D0%B2%D0%B5%D1%82%D1%81%D0%BA%D0%B8%D1%85_%D0%A1%D0%BE%D1%86%D0%B8%D0%B0%D0%BB%D0%B8%D1%81%D1%82%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D1%85_%D0%A0%D0%B5%D1%81%D0%BF%D1%83%D0%B1%D0%BB%D0%B8%D0%BA_%E2%84%96_36,_1967_%D0%B3.jpg",
+      "w": 880,
+      "h": 665,
+      "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+    },
+    "sudak": {
+      "file": "sudak.webp",
+      "alt": "Stone memorial topped with a cube carrying the Crimean Tatar tamga",
+      "caption": "Memorial to the deportation of 18 May 1944 in Sudak, Crimea, photographed in 2010.",
+      "author": "Lystopad",
+      "date": "2010",
+      "licence": "CC BY-SA 3.0",
+      "src": "https://commons.wikimedia.org/wiki/File:18_May_Monument_in_Sudak_(Monument_of_Crimean_Tatars_Deportation).jpg",
+      "w": 880,
+      "h": 660,
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+    }
+  },
+  "sources": {
+    "gko5859": {
+      "type": "Archival document",
+      "title": "State Defense Committee Decree No. 5859ss, “On the Crimean Tatars”",
+      "author": "State Defense Committee of the USSR",
+      "year": "11 May 1944",
+      "where": "English translation by the Library of Congress, on Wikisource",
+      "url": "https://en.wikisource.org/wiki/State_Defense_Committee_Decree_No._5859ss"
+    },
+    "gko5984": {
+      "type": "Archival document",
+      "title": "State Defense Committee Decree No. 5984ss on Bulgarians, Greeks and Armenians of Crimea",
+      "author": "State Defense Committee of the USSR",
+      "year": "2 June 1944",
+      "where": "Russian text on Wikisource",
+      "url": "https://ru.wikisource.org/wiki/Постановление_ГКО_№_5984сс_от_02.06.44"
+    },
+    "ukaz493": {
+      "type": "Archival document",
+      "title": "Decree No. 493, “On citizens of Tatar nationality, formerly living in the Crimea”",
+      "author": "Presidium of the Supreme Soviet of the USSR",
+      "year": "5 September 1967",
+      "where": "Overview with references on Wikipedia; scan of the gazette on Wikimedia Commons",
+      "url": "https://en.wikipedia.org/wiki/Ukaz_493"
+    },
+    "razhepaeva": {
+      "type": "Academic article",
+      "title": "Crimean Tatars: deportation and fate of the people in Kazakhstan",
+      "author": "Razhepaeva F. Z.",
+      "year": "2021",
+      "where": "Bulletin of L. N. Gumilyov ENU, 4(137), pp. 92–106. DOI 10.32523/2616-7255-2021-137-4-92-106",
+      "url": "https://bulhistphaa.enu.kz/index.php/main/article/view/138"
+    },
+    "suleimenova": {
+      "type": "Academic article",
+      "title": "Deportation of the Crimean Tatars to Kazakhstan",
+      "author": "Suleimenova D. K.",
+      "year": "2016",
+      "where": "Bulletin of KazNPU, 1(48), pp. 336–339. The live page is offline; this is the archived copy",
+      "url": "https://web.archive.org/web/20221104215904/https://articlekz.com/article/18277"
+    },
+    "kalybekova": {
+      "type": "Academic article",
+      "title": "Deportation of peoples to Kazakhstan during the Great Patriotic War",
+      "author": "Kalybekova M. Ch.",
+      "year": "2015",
+      "where": "Humanities in Siberia, 22(1), pp. 98–102",
+      "url": "https://www.sibran.ru/upload/iblock/b73/b738851c16c2418e1e096f0434f41b03.pdf"
+    },
+    "pohl": {
+      "type": "Academic article",
+      "title": "The 1944 Soviet Deportation of Crimean Tatars to Uzbekistan and the Urals as Special Settlers",
+      "author": "Pohl J. O.",
+      "year": "2024",
+      "where": "Wschodnioznawstwo. DOI 10.4467/20827695WSC.24.003.20618. Cites the State Archive of the Russian Federation",
+      "url": "https://ejournals.eu/en/journal_article_files/full_text/0193d441-3a8b-7213-9ad7-b3ed78705b3a/download"
+    },
+    "bugai": {
+      "type": "Academic article",
+      "title": "Deportation of Peoples",
+      "author": "Bugai N. F.",
+      "year": "1990s",
+      "where": "Republished by Scepsis (in Russian)",
+      "url": "https://scepsis.net/library/id_1237.html"
+    },
+    "kurtseitov2024": {
+      "type": "Academic article",
+      "title": "Forced resettlement of the Crimean Tatar people in 1944 and the abolition of the Crimean ASSR",
+      "author": "Kurtseitov R. D.",
+      "year": "2024",
+      "where": "Crimean Historical Review, 11(1), pp. 46–82. DOI 10.22378/kio.2024.1.46-82",
+      "url": "https://journals.rcsi.science/2313-612X/article/download/266527/245474"
+    },
+    "kurtseitov2016": {
+      "type": "Academic article",
+      "title": "The Second World War and the Crimean Tatars: military service, Soviet and modern myths of collaboration",
+      "author": "Kurtseitov R. D.",
+      "year": "2016",
+      "where": "Karazin University Bulletin, issue 37",
+      "url": "https://periodicals.karazin.ua/ssms/article/download/8040/7522"
+    },
+    "kydyralina": {
+      "type": "Academic article",
+      "title": "From the history of the deportation of the Crimean Tatar people to Kazakhstan",
+      "author": "Kydyralina Zh. U.",
+      "year": "2012",
+      "where": "Kultura narodov Prichernomorya, 228, pp. 75–77. We could read it only through the Wikipedia summary. The library server does not always respond",
+      "url": "http://dspace.nbuv.gov.ua/bitstream/handle/123456789/45865/19-Kydyralina.pdf"
+    },
+    "abdulkhairov": {
+      "type": "Academic article",
+      "title": "Crimean Tatars in special settlement in the Kazakh SSR (1944–1957)",
+      "author": "Abdulkhairov A. Z.",
+      "year": "2019",
+      "where": "Uchenye zapiski KIPU, 1–2, pp. 52–58. We could read it only through the Wikipedia summary",
+      "url": "https://www.elibrary.ru/item.asp?id=39200501"
+    },
+    "zhankadamova": {
+      "type": "Oral history",
+      "title": "Deportation processes in East Kazakhstan in the context of oral history",
+      "author": "Zhankadamova G., Atantayeva B., Akhmetova R.",
+      "year": "2023",
+      "where": "KazNU Bulletin, History series, 3(110). DOI 10.26577/JH.2023.v110.i3.07",
+      "url": "https://bulletin-history.kaznu.kz/index.php/1-history/article/download/1727/957/4081"
+    },
+    "bekirova": {
+      "type": "Document collection",
+      "title": "“We saw hell on earth…”: 70 years since the deportation of the Crimean Tatar people",
+      "author": "Bekirova G. (ed.)",
+      "year": "2014",
+      "where": "Kyiv, Stylos. Documents and testimonies (in Russian)",
+      "url": "https://vtoraya-literatura.com/pdf/my_videli_ad_na_zemle_k_70-letiyu_deportatsii_kryskotatarskogo_naroda_2014__ocr.pdf"
+    },
+    "collection2019": {
+      "type": "Document collection",
+      "title": "From the History of Deportations. Kazakhstan, 1939–1945. Volume 3",
+      "author": "Archive of the President of the Republic of Kazakhstan",
+      "year": "2019",
+      "where": "Almaty, LEM, 708 pp. Catalogue page",
+      "url": "http://archive.president.kz/ru/publications/sborniki/"
+    },
+    "anes": {
+      "type": "Document collection",
+      "title": "Deported Peoples of Kazakhstan: Time and Fate",
+      "author": "Anes G. (ed.)",
+      "year": "1998",
+      "where": "Almaty, Arys. National Library catalogue record",
+      "url": "https://kazneb.kz/kk/catalogue/view/1110971"
+    },
+    "temirgaleev": {
+      "type": "Dataset or map",
+      "title": "Map of Crimean Tatar special settlers by region on 1 January 1953",
+      "author": "Temirgaleev R., after Zemskov V. N., Special Settlers in the USSR, 1930–1960 (Nauka, 2005, pp. 213–224)",
+      "year": "2022",
+      "where": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:%D0%A7%D0%B8%D1%81%D0%BB%D0%B5%D0%BD%D0%BD%D0%BE%D1%81%D1%82%D1%8C_%22%D1%81%D0%BF%D0%B5%D1%86%D0%BF%D0%BE%D1%81%D0%B5%D0%BB%D0%B5%D0%BD%D1%86%D0%B5%D0%B2%22-%D0%BA%D1%80%D1%8B%D0%BC%D1%81%D0%BA%D0%B8%D1%85_%D1%82%D0%B0%D1%82%D0%B0%D1%80_%D0%BF%D0%BE_%D1%81%D1%83%D0%B1%D1%8A%D0%B5%D0%BA%D1%82%D0%B0%D0%BC_%D0%A1%D0%A1%D0%A1%D0%A0_%D0%BD%D0%B0_1_%D1%8F%D0%BD%D0%B2%D0%B0%D1%80%D1%8F_1953_%D0%B3.png"
+    },
+    "hrw": {
+      "type": "Report",
+      "title": "“Punished Peoples” of the Soviet Union: The Continuing Legacy of Stalin’s Deportations",
+      "author": "Human Rights Watch (Helsinki Watch)",
+      "year": "1991",
+      "where": "New York",
+      "url": "https://www.hrw.org/reports/pdfs/u/ussr/ussr.919/usssr919full.pdf"
+    },
+    "ruwiki": {
+      "type": "Encyclopedia",
+      "title": "Crimean Tatars in Kazakhstan",
+      "author": "Russian Wikipedia",
+      "year": "read in 2026",
+      "where": "Summarises Kydyralina, Abdulkhairov and the census",
+      "url": "https://ru.wikipedia.org/wiki/Крымские_татары_в_Казахстане"
+    },
+    "enwiki": {
+      "type": "Encyclopedia",
+      "title": "Deportation of the Crimean Tatars",
+      "author": "English Wikipedia",
+      "year": "read in 2026",
+      "where": "Used as an index to Uehling, Williams, Buckley, Ediev and others",
+      "url": "https://en.wikipedia.org/wiki/Deportation_of_the_Crimean_Tatars"
+    },
+    "famine": {
+      "type": "Encyclopedia",
+      "title": "Kazakh famine of 1930–1933",
+      "author": "English Wikipedia",
+      "year": "read in 2026",
+      "where": "Compares the published death estimates",
+      "url": "https://en.wikipedia.org/wiki/Kazakh_famine_of_1930–1933"
+    },
+    "ametkhan": {
+      "type": "Encyclopedia",
+      "title": "Amet-khan Sultan",
+      "author": "English Wikipedia",
+      "year": "read in 2026",
+      "where": "Biography with references",
+      "url": "https://en.wikipedia.org/wiki/Amet-khan_Sultan"
+    },
+    "atamura": {
+      "type": "Textbook",
+      "title": "History of Kazakhstan, Grade 11",
+      "author": "Atamura publishing house",
+      "year": "online edition",
+      "where": "Chapter on deported peoples",
+      "url": "https://atamuraweb.kz/?page_id=18820"
+    },
+    "kazpravda": {
+      "type": "Press",
+      "title": "Facts of history: the deportation of Turkic peoples to Kazakhstan",
+      "author": "Kazakhstanskaya Pravda",
+      "year": "online",
+      "where": "State newspaper",
+      "url": "https://kazpravda.kz/n/fakty-istorii-deportatsiya-tyurkskih-narodov-v-kazahstan/"
+    },
+    "ehistory": {
+      "type": "Press",
+      "title": "Deportation. The long resistance of the Crimean Tatars",
+      "author": "e-history.kz",
+      "year": "online",
+      "where": "Kazakhstan’s state history portal",
+      "url": "https://e-history.kz/ru/news/show/28627/"
+    },
+    "krymmyths": {
+      "type": "Press",
+      "title": "Crimean Tatars in the Second World War: myths and realities",
+      "author": "Krym.Realii",
+      "year": "2016",
+      "where": "Radio Free Europe / Radio Liberty",
+      "url": "https://ru.krymr.com/a/28100021.html"
+    },
+    "memetova": {
+      "type": "Testimony",
+      "title": "Testimony of Uriye Memetova",
+      "author": "Krym.Realii with the Unutma project",
+      "year": "2019",
+      "where": "Radio Free Europe / Radio Liberty",
+      "url": "https://ru.krymr.com/a/deportacia-krymskih-tatar-uriye-memetova/30052837.html"
+    },
+    "mambetov": {
+      "type": "Testimony",
+      "title": "Testimony of Abdugafar Mambetov",
+      "author": "Krym.Realii with the Unutma project",
+      "year": "2019",
+      "where": "Radio Free Europe / Radio Liberty",
+      "url": "https://ru.krymr.com/a/depotaciya-krimskih-tatar-abdugafar-mambetov/29693147.html"
+    },
+    "dzhelilov": {
+      "type": "Testimony",
+      "title": "Testimony of Kemal Dzhelilov, in “Memories of the repressed”, part 2",
+      "author": "Argument",
+      "year": "2016",
+      "where": "Collected testimonies (in Russian)",
+      "url": "https://argumentua.com/stati/deportatsiya-krymskotatarskogo-naroda-vospominaniya-repressirovannykh-chast-2"
+    },
+    "newtimes": {
+      "type": "Testimony",
+      "title": "Family memoir of the 1944 deportation",
+      "author": "The New Times",
+      "year": "2014",
+      "where": "Magazine article (in Russian)",
+      "url": "https://newtimes.ru/articles/detail/82573/"
+    },
+    "sibreal": {
+      "type": "Testimony",
+      "title": "“Father remembered the deportation, drank and cried.” Crimean Tatars in Kazakhstan mark their day of memory",
+      "author": "Sibir.Realii",
+      "year": "2024",
+      "where": "Radio Free Europe / Radio Liberty",
+      "url": "https://www.sibreal.org/a/otets-vspominal-deportatsiyu-vypival-i-plakal-krymskie-tatary-v-kazahstane-otmechayut-den-pamyati/32952099.html"
+    },
+    "currenttime": {
+      "type": "Testimony",
+      "title": "“Grandmother and grandfather did not like to be pitied”: descendants of deported peoples speak",
+      "author": "Current Time",
+      "year": "2024",
+      "where": "Radio Free Europe / Radio Liberty",
+      "url": "https://www.currenttime.tv/a/32952097.html"
+    },
+    "tobacco": {
+      "type": "Press",
+      "title": "Deported Crimean Tatars built up tobacco growing in Kazakhstan",
+      "author": "crimeantatars.club",
+      "year": "online",
+      "where": "Community website",
+      "url": "https://www.crimeantatars.club/life/diaspora/deportirovannye-krymskie-tatary-podnimali-v-kazahstane-tabakovodstvo"
+    }
+  }
+}

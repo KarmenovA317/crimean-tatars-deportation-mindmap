@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Deportation of the Crimean Tatars to Kazakhstan (1944): a mind map</title>
+  <meta name="description" content="An interactive mind map of the 1944 deportation of the Crimean Tatars to Kazakhstan: chronology, causes, local response, living conditions, consequences and source analysis.">
+  <meta name="theme-color" content="#141414">
+  <meta property="og:title" content="Deportation of the Crimean Tatars to Kazakhstan (1944)">
+  <meta property="og:description" content="A mind map with a route map, a timeline and checked sources.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/fonts/cormorant.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="data.json" as="fetch" crossorigin>
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="modulepreload" href="js/util.js">
+  <link rel="modulepreload" href="js/mindmap.js">
+  <link rel="modulepreload" href="js/panel.js">
+  <link rel="modulepreload" href="js/views.js">
+  <script type="module" src="js/app.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="bar">
+    <a class="brand" href="#/">
+      <svg viewBox="28 28 94 54" aria-hidden="true"><path d="M40 30v30H30v10h20V40h20v30H60v10h30V70H80V40h20v30h20V60h-10V30Z"/></svg>
+      <span>Soviet Deportation Policy <em>The fate of peoples deported to Kazakhstan</em></span>
+    </a>
+    <nav class="tabs" aria-label="Views">
+      <a href="#/" data-view="mind">Mind map</a>
+      <a href="#/route" data-view="route">Route map</a>
+      <a href="#/timeline" data-view="timeline">Timeline</a>
+      <a href="#/sources" data-view="sources">Sources</a>
+    </nav>
+    <form class="search" role="search" autocomplete="off">
+      <label class="sr" for="q">Search topics</label>
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.500" cy="10.500" r="6.500"/><path d="m15.500 15.500 5 5"/></svg>
+      <input id="q" type="search" placeholder="Search topics" role="combobox" aria-expanded="false" aria-controls="results" aria-autocomplete="list">
+      <ul id="results" role="listbox" aria-label="Matching topics" hidden></ul>
+    </form>
+    <button class="btn gold" id="start-defense" type="button">Defense mode</button>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <h1 class="sr">Deportation of the Crimean Tatars to Kazakhstan (1944)</h1>
+
+    <section id="view-mind" class="view" aria-label="Mind map">
+      <div class="stage">
+        <svg id="mind" class="mind" aria-label="Mind map with six branches"></svg>
+        <p class="hint" id="hint">Choose a branch to open its topics</p>
+        <div class="tools" role="group" aria-label="Map controls">
+          <button type="button" class="btn" id="expand" aria-pressed="false">Expand all</button>
+          <button type="button" class="btn sq" id="zoom-in" aria-label="Zoom in">+</button>
+          <button type="button" class="btn sq" id="zoom-out" aria-label="Zoom out">−</button>
+          <button type="button" class="btn" id="fit">Fit to screen</button>
+          <button type="button" class="btn" id="keys">Keyboard</button>
+        </div>
+        <ul class="legend" id="legend" aria-label="How well each topic is supported"></ul>
+      </div>
+      <div class="tree" id="tree"></div>
+    </section>
+
+    <section id="view-route" class="view" aria-label="Route map" hidden></section>
+    <section id="view-timeline" class="view" aria-label="Timeline" hidden></section>
+    <section id="view-sources" class="view" aria-label="Sources" hidden></section>
+    <noscript><p class="noscript">This mind map needs JavaScript. All of its text is also in the file <a href="data.json">data.json</a>.</p></noscript>
+  </main>
+
+  <aside id="panel" class="panel" aria-labelledby="panel-title" hidden></aside>
+  <dialog id="defense" class="defense" aria-label="Defense mode"></dialog>
+  <dialog id="help" class="help" aria-labelledby="help-title">
+    <h2 id="help-title">Keyboard</h2>
+    <dl>
+      <div><dt><kbd>←</kbd> <kbd>→</kbd> <kbd>↑</kbd> <kbd>↓</kbd></dt><dd>Move between topics</dd></div>
+      <div><dt><kbd>Enter</kbd></dt><dd>Open a branch or read a topic</dd></div>
+      <div><dt><kbd>Esc</kbd></dt><dd>Close the reading panel</dd></div>
+      <div><dt><kbd>1</kbd> to <kbd>6</kbd></dt><dd>Jump to a branch</dd></div>
+      <div><dt><kbd>E</kbd></dt><dd>Expand or collapse all</dd></div>
+      <div><dt><kbd>+</kbd> <kbd>−</kbd> <kbd>0</kbd></dt><dd>Zoom in, zoom out, fit to screen</dd></div>
+      <div><dt><kbd>/</kbd></dt><dd>Search</dd></div>
+      <div><dt><kbd>D</kbd></dt><dd>Start defense mode</dd></div>
+    </dl>
+    <form method="dialog"><button class="btn dark">Close</button></form>
+  </dialog>
+</body>
+</html>
